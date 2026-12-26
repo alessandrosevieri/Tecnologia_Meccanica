@@ -5,7 +5,7 @@ import * as F from './fisica/perno-comparatore.js';
 import { perno } from './disegno/perno.js';
 import { stanza } from './grafica/stanza.js';
 import { Banco, KM, PIANO } from './grafica/metrologia.js';
-const it = (x, k = 3) => (+x).toLocaleString('it-IT', { maximumFractionDigits: k, useGrouping: false }).replace('-', '−'), sg = x => (x > 0 ? '+' : '') + it(x, 1), SU = -3, AMP = 5;      // AMP: quanto è ingrandito lo spostamento del perno nella scena
+const it = (x, k = 3) => (+x).toLocaleString('it-IT', { maximumFractionDigits: k, useGrouping: false }).replace('-', '−'), sg = x => (x > 0 ? '+' : '') + it(Math.abs(x) < .05 ? 0 : x, 1), SU = -3, AMP = 5;      // AMP: quanto è ingrandito lo spostamento del perno nella scena
 const nuovaM = i => ({ ...macchina(), cmp: '', B: [], pul: 0, acc: 0, unisci: 0, sotto: '', pre: SU, vite: 0, zero: 0, T: i.T, x: -D.corsa, sez: 0, L: [null, null, null], X: [null, null, null], ric: null, deriva: 0 }), INI = { D: 20, L: 70 };
 const fatte = C => C.S.m.L.every(x => x !== null), quale = C => F.difetto(C.inc, C.S.m), passoC = m => m.cmp === 'grande' ? 10 : 1, segue = C => !C.lib() && !C.S.ver, tocca = m => m.pre > 0;
 // Che cosa segna adesso il comparatore, in µm. null: la punta non tocca

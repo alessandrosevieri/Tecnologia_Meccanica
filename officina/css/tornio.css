@@ -19,3 +19,6 @@
 .bloc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:8px}.bloc button{min-height:44px;padding:0;border:1px solid var(--tocca);background:var(--alto);border-radius:9px;font-size:15px}.bloc [aria-pressed=true]{background:#4d3a1b;border-width:2px;font-weight:700}
 body:has(.doppio) .viste{display:none}.doppio{position:relative;display:flex;justify-content:center;align-items:center;gap:14px;height:100%;padding:8px 10px;box-sizing:border-box}.doppio svg{height:100%;width:auto;max-width:48%}.doppio b{position:absolute;right:12px;top:10px;font:600 17px var(--mono);color:var(--strum)}.spz .pi{stroke:#8d9a9f;stroke-width:3}.spz circle,.spz .bk{fill:#8d9a9f}.spz .pt{fill:#c9d1d4}
 #disegno.pieno:has(.doppio){padding:4px}
+.raf .zo{fill:#74dcc6;opacity:.18}
+.passo [data-d="50"],.passo [data-d="-50"],.passo [data-d="20"],.passo [data-d="-20"]{font-size:14px;padding:0}
+.passo button:is([data-sposta=Ta],[data-sposta=Tr],[data-sposta=min]){font-size:15px!important;padding:0}

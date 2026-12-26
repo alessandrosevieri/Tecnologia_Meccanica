@@ -1,7 +1,7 @@
 // Misura per confronto: pila di blocchetti, azzeramento, punto di inversione, temperatura. Nessuna grafica. mm e µm.
 import { dado } from './casuale.js';
 import { DATI as D } from '../missioni/perno-comparatore-dati.js';
-export const c3 = x => Math.round(x * 1000) / 1000; const it = (x, k = 3) => (+x).toLocaleString('it-IT', { maximumFractionDigits: k, useGrouping: false }).replace('-', '−'), sg = x => (x > 0 ? '+' : '') + it(x, 1);
+export const c3 = x => Math.round(x * 1000) / 1000; const it = (x, k = 3) => (+x).toLocaleString('it-IT', { maximumFractionDigits: k, useGrouping: false }).replace('-', '−'), sg = x => (x > 0 ? '+' : '') + it(Math.abs(x) < .05 ? 0 : x, 1);
 export function incarico(n, livello = 'guidato', due = false) {
   const g = dado(n * 7333 + 57), d = g.scegli(D.diametri), cl = g.scegli(Object.keys(D.classi).filter(k => D.classi[k].some(q => d <= q[0]) && !(k === 'f7' && d < 18))), [, es, ei] = D.classi[cl].find(q => d <= q[0]), IT = es - ei, tc = D.cil[IT], caso = g.scegli(['ok', 'ok', 'su', 'giu', 'cil']), H = c3(Math.round((d + (es + ei) / 2000) * 100) / 100), T = g.intero(28, 42);
   let S; const m = (es + ei) / 2, mescola = L => { const k = g.intero(0, 2); return [L[k], L[(k + 1) % 3], L[(k + 2) % 3]]; }; if (caso === 'cil') { const a = Math.round(ei + 2), b = Math.round(a + 2 * tc + 2); S = mescola([a, b, Math.round((a + b) / 2)]); } else { const s = g.intero(1, Math.max(1, 2 * tc - 2)), c = caso === 'ok' ? Math.round(m) : caso === 'su' ? es + g.intero(2, 4) + s : ei - g.intero(2, 4); S = caso === 'ok' ? mescola([c, c + Math.floor(s / 2), c - Math.ceil(s / 2)]) : mescola([c, c - s, c - Math.floor(s / 2)]); }

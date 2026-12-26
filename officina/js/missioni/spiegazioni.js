@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'tempra-rinvenimento': {
+    vedi: 'Un forno, tre modi di raffreddare e un perno d’acciaio.', capire: 'Come lo stesso acciaio può diventare tenero, durissimo o tenace.', serve: 'Alberi, perni e bulloni importanti sono bonificati: da questo dipende se reggono o si spezzano.',
+    passi: [
+      ['Leggere acciaio, diametro e durezza.', 'L’acciaio dice che cosa può diventare. Il diametro dice quanto è difficile raffreddarlo dentro.', 'La durezza richiesta è un campo, non un numero.'],
+      ['Calcolare temperatura, tempi e rinvenimento.', 'Il cuore deve passare da 800 a 500 °C in meno del tempo massimo.', 'Il tempo del bagno cresce con il quadrato del diametro.', 1],
+      ['Scaldare e tenere in forno.', 'Sopra Ac3 tutto diventa austenite. Serve tempo perché ci arrivi anche il cuore.', 'Troppo caldo il grano cresce e il pezzo diventa fragile.'],
+      ['Spegnere in fretta e agitare.', 'Meno secondi in aria, e il velo di vapore rotto dal movimento.', 'Un bagno più violento del necessario incrina il pezzo.'],
+      ['Rinvenire e controllare.', 'Il rinvenimento toglie un po’ di durezza e restituisce tenacità.', 'Un cuore non temprato può avere la durezza giusta e non essere buono.']
+    ]
+  },
   'perno-comparatore': {
     vedi: 'Un piano di riscontro, un comparatore su colonna, blocchetti e un perno.', capire: 'Perché uno strumento preciso può dare un numero falso, e come si evita.', serve: 'Il confronto con un campione è alla base di ogni controllo di precisione, anche in linea.',
     passi: [
