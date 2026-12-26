@@ -1,1 +1,42 @@
-# Tecnologia_Meccanica
+# Tecnologia meccanica
+
+Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrezza la macchina, si costruisce il pezzo, lo si misura.
+
+- [L’albero dal disegno](officina/albero-tornito.html): tornitura, parametri di taglio, freccia, contropunta, tolleranza h9
+
+## Come è fatta una missione
+1. **Prova iniziale:** la mano è subito sulla macchina, per scoprire un errore vero.
+2. **Leggi:** quote, tolleranza, rugosità, ciclo di lavorazione.
+3. **Calcola:** lo studente sceglie formula e dati. Il sito controlla impostazione, unità e conto. Non dà mai il risultato.
+4. **Tornio:** attrezzaggio, sicurezza, azzeramento, previsione, sgrossatura, misura, finitura.
+5. **Controlla:** misure e giudizio: buono, da riprendere, da scartare.
+6. **Migliora:** stesso pezzo con un vincolo in più.
+
+Tre livelli: osservazione, calcolo guidato, calcolo libero. In verifica la guida è spenta.
+
+## Correggere testi e valori
+| Cartella in `officina/js` | Contenuto |
+|---|---|
+| `missioni/` | testi, aiuti, materiali, limiti: si correggono qui |
+| `fisica/` | equazioni e generatore degli incarichi, senza grafica |
+| `disegno/` | disegno costruttivo e scala del micrometro, in SVG |
+| `grafica/` | scene 3D |
+| `base.js`, `kit.js`, `percorso.js` | motore comune |
+| `punteggio.js` | pesi del punteggio |
+| `accesso.js`, `programma.js` | elenco delle lezioni e divisione per anno |
+
+Dopo una modifica: `node officina/test/albero-tornito.test.mjs` e `node officina/test/regole.test.mjs`.
+
+Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo da un indirizzo web.
+
+## Semplificazioni dichiarate
+**L’albero dal disegno.** Un solo inserto per sgrossare e finire. Velocità di taglio, pressioni di taglio e limiti dell’inserto sono valori tipici, da confrontare con il manuale. La forza che piega il pezzo è il 40 % di quella di taglio. La freccia usa il diametro finito. La vibrazione parte da una freccia di 0,05 mm. La rugosità è quella teorica, peggiorata da velocità sbagliate e vibrazioni. Calore, refrigerante e cedimento della macchina non sono calcolati: c’è solo un piccolo gioco diverso per ogni pezzo. Le righe di lavorazione sono ingrandite.
+
+La simulazione prepara al laboratorio, non sostituisce l’addestramento in officina.
+
+## Dati e privacy
+Nessun account. Sul dispositivo restano solo livello, lavori fatti, soprannome facoltativo e segnalazioni. Fa eccezione la fine di una verifica: nome, classe e risultato vanno a chi l’ha creata, solo quando lo studente consegna. La consegna usa il modulo comune `https://alessandrosevieri.github.io/consegna.js`, importato da quell’indirizzo. Il punteggio nel link di una sfida si può falsificare: va bene per giocare, non per i voti.
+
+I nomi dei dati salvati nel browser cominciano con `tecmec.`.
+
+Grafica: [Three.js](https://threejs.org), licenza MIT, in `officina/js/vendor`.

@@ -1,0 +1,7 @@
+/* Comandi del tornio */
+.fino{padding:7px 0;border-bottom:1px solid var(--linea)}.ft{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.ft small{display:block;color:var(--tenue);font-size:13px}.ft output{font:600 19px var(--mono);color:var(--strum)}.fb{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.fb button{min-height:44px;padding:0;border:1px solid var(--tocca);background:var(--alto);border-radius:9px;font-size:14px;letter-spacing:-.02em}.fb button:disabled{border-color:var(--linea);color:#777e81}
+.ciclo{margin:0 0 10px;padding:8px 10px 8px 32px;background:var(--fondo);border-radius:9px;font-size:15px;color:var(--tenue)}.ciclo li{padding:2px 0}.ciclo .f{color:var(--bene)}
+#lente{margin-bottom:6px}.eti.r{color:var(--male)}
+@media (max-width:950px) and (orientation:landscape){.fb button{min-height:40px}.ciclo{padding-top:4px;padding-bottom:4px;font-size:14px}}
+/* Telefoni piccoli: prima il lavoro, poi la scena */
+@media (max-width:880px) and (orientation:portrait) and (max-height:660px){#corpo .fase{display:none}#piede{padding:4px 12px 5px}#ora{margin-top:5px;padding:5px 10px}body[data-scheda=leggi] .app{grid-template-rows:19% minmax(0,1fr)}body[data-scheda=lavora] .app{grid-template-rows:30% minmax(0,1fr)}body[data-scheda=leggi] .viste{display:none}#corpo{padding-top:6px}nav button{min-height:38px}}
