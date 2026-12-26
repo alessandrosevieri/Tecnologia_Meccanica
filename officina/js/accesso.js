@@ -3,7 +3,8 @@ export const LEZIONI = [
   { id: 'prova-trazione', titolo: 'Il certificato che non torna', sotto: 'Tira un provino fino a romperlo e scopri se la barra è come dichiarato.', temi: 'Prova di trazione, Rp0,2, Rm, allungamento, certificati', url: 'officina/prova-trazione.html' },
   { id: 'prova-durezza', titolo: 'L’impronta giusta', sotto: 'Scegli penetratore e carico, misura l’impronta e giudica il pezzo.', temi: 'Durezza Brinell, Vickers, Rockwell, spessore minimo', url: 'officina/prova-durezza.html' },
   { id: 'prova-resilienza', titolo: 'Il pendolo e il freddo', sotto: 'Raffredda i provini, sgancia il pendolo e scopri se l’acciaio diventa fragile.', temi: 'Resilienza Charpy, transizione duttile-fragile', url: 'officina/prova-resilienza.html' },
-  { id: 'albero-tornito', titolo: 'L’albero dal disegno', sotto: 'Attrezza il tornio, azzera, sgrossa, misura e porta l’albero a quota.', temi: 'Tornitura, parametri di taglio, freccia, contropunta, tolleranza h9', url: 'officina/albero-tornito.html' }
+  { id: 'albero-tornito', titolo: 'L’albero dal disegno', sotto: 'Attrezza il tornio, azzera, sgrossa, misura e porta l’albero a quota.', temi: 'Tornitura, parametri di taglio, freccia, contropunta, tolleranza h9', url: 'officina/albero-tornito.html' },
+  { id: 'cava-fresata', titolo: 'La cava in quota', sotto: 'Trova lo spigolo, sgrossa, misura e allarga una cava fino alla quota.', temi: 'Fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9', url: 'officina/cava-fresata.html' }
 ];
 const Q = new URLSearchParams(location.search), noto = id => LEZIONI.some(l => l.id === id);
 // La scelta del docente viaggia nel link: «a.b_20270120» = la lezione a subito, la b dal 20 gennaio 2027.

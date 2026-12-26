@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'cava-fresata': {
+    vedi: 'Una fresatrice verticale con morsa, cercatore di spigoli e fresa a candela.', capire: 'Come si mette una cava nel punto giusto e come si porta in tolleranza la larghezza.', serve: 'Chiavette, guide e scorrimenti funzionano solo se la cava è precisa. L’origine pezzo si prende così anche sulle macchine CNC.',
+    passi: [
+      ['Leggere riferimento, posizione, larghezza e profondità.', 'La faccia A dice da dove si misura. La tolleranza H9 dice quanto può allargarsi la cava.', 'Misurare dalla faccia sbagliata sposta tutto.'],
+      ['Calcolare parallele, giri, avanzamento, passate e potenza.', 'L’avanzamento conta tutti i denti. La potenza dice se il motore regge.', 'Dimenticare i denti: l’avanzamento viene un terzo del giusto.', 1],
+      ['Bloccare il pezzo e battere.', 'Le parallele tengono il fondo della cava sopra le ganasce.', 'Se il pezzo non appoggia bene, la profondità cambia da un capo all’altro.'],
+      ['Trovare lo spigolo.', 'Quando il cercatore smette di sbandare, l’asse è a mezzo diametro dalla faccia.', 'Scrivere zero in quel punto sposta la cava del raggio.'],
+      ['Sgrossare, misurare e finire i fianchi.', 'La fresa riaffilata taglia più stretto. La misura dice quanto manca, da dividere fra due fianchi.', 'In discordanza il fianco viene ruvido.']
+    ]
+  },
   'prova-durezza': {
     vedi: 'Un durometro: una tavola che sale, un penetratore e un comparatore.', capire: 'Come si sceglie la prova giusta e quando un’impronta vale.', serve: 'La durezza si misura su pezzi finiti, senza romperli: è il controllo più usato dopo un trattamento termico.',
     passi: [

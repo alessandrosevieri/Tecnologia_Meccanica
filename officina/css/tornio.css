@@ -10,3 +10,5 @@
 .graf .fp{text-anchor:start;fill:#74dcc6;font-weight:700;font-size:11px}th.n{text-align:right}
 .mic2 .fisso{stroke:#15181a;stroke-width:1.6}.mic2 .linea{stroke:#f29a2e;stroke-width:2.2}.app .fer{fill:#59646a}.app .col{fill:#8d9a9f}.app .pro{fill:#cfd6d8;stroke:#15181a}.app .mez{stroke:#74dcc6;stroke-dasharray:4 3}.scelta b{overflow-wrap:anywhere}
 #disegno.pieno .graf{width:100%;height:100%;margin:0;border-radius:0}
+/* Fresatrice */
+[data-lista]{white-space:nowrap}.fb.q4{grid-template-columns:repeat(4,minmax(0,1fr))}.pianta .ma{fill:#59646a}.pianta .va{fill:#1d2022}.pianta .fr0{fill:#8d9a9f;stroke:#f0f1ef;stroke-width:1.5}.pianta .gi{fill:none;stroke:#15181a;stroke-width:3}.pianta .pu{fill:#15181a}
