@@ -5,6 +5,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Il certificato che non torna](officina/prova-trazione.html): prova di trazione, Rp0,2, Rm, allungamento, certificati
 - [L’impronta giusta](officina/prova-durezza.html): Brinell, Vickers, Rockwell, spessore minimo, distanza dal bordo
 - [Il pendolo e il freddo](officina/prova-resilienza.html): resilienza Charpy, transizione duttile-fragile
+- [Il comparatore bugiardo](officina/perno-comparatore.html): blocchetti, comparatore, tolleranze ISO, cilindricità, temperatura
 - [L’albero dal disegno](officina/albero-tornito.html): tornitura, parametri di taglio, freccia, contropunta, tolleranza h9
 - [La cava in quota](officina/cava-fresata.html): fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9
 - [Il foro H7](officina/foro-alesato.html): foratura, alesatura, sovrametallo, scarico dei trucioli, calibro passa/non passa
@@ -49,6 +50,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **L’impronta giusta.** Una sola impronta invece di più impronte. L’effetto del bordo è indicativo. Campi di durezza tipici.
 
 **Il pendolo e il freddo.** Curva di transizione modellata, tre provini poco dispersi, riscaldamento fuori dalla vasca indicativo.
+
+**Il comparatore bugiardo.** Polvere e aria fra i blocchetti hanno un effetto fisso. La cilindricità è stimata con tre diametri. Lo spostamento del perno è ingrandito. Il calore delle mani non è calcolato.
 
 La simulazione prepara al laboratorio, non sostituisce l’addestramento in officina.
 

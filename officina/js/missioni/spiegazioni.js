@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'perno-comparatore': {
+    vedi: 'Un piano di riscontro, un comparatore su colonna, blocchetti e un perno.', capire: 'Perché uno strumento preciso può dare un numero falso, e come si evita.', serve: 'Il confronto con un campione è alla base di ogni controllo di precisione, anche in linea.',
+    passi: [
+      ['Leggere diametro, cilindricità e temperatura.', 'Le quote valgono a 20 °C. La cilindricità è una tolleranza in più.', 'Un perno può avere i diametri giusti e non essere cilindrico.'],
+      ['Calcolare limiti, pila e limiti di lettura.', 'Il comparatore segna perno meno pila: i limiti vanno riportati alla pila.', 'Usare gli scostamenti del disegno come limiti di lettura è l’errore più comune.', 1],
+      ['Comporre la pila e azzerare.', 'Blocchetti puliti e accostati, precarico, vite stretta. Solo dopo si azzera.', 'La polvere pesa quanto metà della tolleranza.'],
+      ['Cercare il punto di inversione in tre sezioni.', 'Il diametro è il valore più alto. Tre sezioni mostrano se il perno è conico o panciuto.', 'Un perno caldo sembra più grosso.'],
+      ['Ricontrollare lo zero e giudicare.', 'Se lo zero non torna, tutte le letture sono da rifare.', 'Prima la validità della misura, poi il giudizio sul perno.']
+    ]
+  },
   'foro-alesato': {
     vedi: 'Un trapano a colonna. La piastra è in sezione: si vede dentro il foro.', capire: 'Perché per un foro preciso servono più utensili e perché ognuno si usa in modo diverso.', serve: 'Spine, perni e cuscinetti entrano solo in fori precisi. Il tampone si usa ogni giorno nel controllo di serie.',
     passi: [
