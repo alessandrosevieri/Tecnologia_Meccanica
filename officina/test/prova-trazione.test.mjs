@@ -1,0 +1,11 @@
+import * as F from '../js/fisica/prova-trazione.js'; import { DATI as D } from '../js/missioni/prova-trazione-dati.js'; import { prova, vic } from './comuni.mjs';
+const { v, conti, fine } = prova();
+v('area a mano', vic(Math.PI * 100 / 4, 78.54)); const st = {};
+for (const due of [false, true]) for (let n = 1; n <= 2000; n++) { const i = F.incarico(n, 'guidato', due), t = n + (due ? ' due' : ''), k = F.curva(i), m = { L0: i.L0, cella: F.giustaCella(i), serra: 75, est: 2, x: c(.002 * i.L0) }; st[i.caso] = (st[i.caso] || 0) + 1;
+  v(t + ' ripetibile', JSON.stringify(F.incarico(n, 'guidato', due).vero) === JSON.stringify(i.vero)); v(t + ' stesso materiale', F.incarico(n, 'libero', !due).mat === i.mat); v(t + ' curva sensata', k.n > 3 && k.Ag < k.Af && i.vero.Rp < i.vero.Rm, k.n + ' ' + k.Ag + ' ' + k.Af);
+  let p = 0, ok = true; for (let e = 0; e <= k.Ag; e += k.Ag / 60) { const s = F.tensione(i, e); if (s < p - 1e-6) ok = false; p = s; } v(t + ' cresce fino al massimo', ok); v(t + ' massimo', vic(F.tensione(i, k.Ag), i.vero.Rm, .002)); v(t + ' elastica', vic(F.tensione(i, .1 * i.vero.Rp / i.M.E), .1 * i.vero.Rp, .01));
+  v(t + ' parallela dà Rp0,2', vic(F.parallela(i, .002 * i.L0) / i.S, i.vero.Rp, .002), F.parallela(i, .002 * i.L0) / i.S + ' ' + i.vero.Rp); v(t + ' cella esiste', F.giustaCella(i) * 1000 >= i.vero.Rm * i.S, F.giustaCella(i));
+  v(t + ' esito atteso', F.esito(i, m) === (i.caso === 'ok' ? 'buono' : 'scarto'), i.caso + F.esito(i, m) + JSON.stringify(F.risultati(i, m))); if (i.caso !== 'ok') v(t + ' solo il valore giusto è fuori', F.fuori(i, m).includes(i.caso), F.fuori(i, m)); const r = F.risultati(i, m); v(t + ' E', vic(r.E, i.M.E, .03), r.E);
+  for (const [k2, q] of [['scivola', { serra: 40 }], ['ganasce', { serra: 98 }], ['noest', { est: 0 }], ['l0', { L0: i.L0 + 5 }], ['parallela', { x: .002 * i.L0 * 2 }], ['parallela', { x: .2 }]]) if (!(k2 === 'parallela' && Math.abs(q.x - .002 * i.L0) < .015)) v(t + ' difetto ' + k2, F.difetto(i, { ...m, ...q }) === k2, F.difetto(i, { ...m, ...q })); if (i.vero.Rm * i.S > 20000) v(t + ' fondo scala', F.difetto(i, { ...m, cella: 20 }) === 'fondo');
+  conti(t, F.passi(i, { m }), F.gettoni(i, { m })); conti(t + ' senza stato', F.passi(i), F.gettoni(i)); }
+function c(x) { return Math.round(x * 100) / 100; } fine(st);

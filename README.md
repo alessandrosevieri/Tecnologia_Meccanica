@@ -2,6 +2,9 @@
 
 Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrezza la macchina, si costruisce il pezzo, lo si misura.
 
+- [Il certificato che non torna](officina/prova-trazione.html): prova di trazione, Rp0,2, Rm, allungamento, certificati
+- [L’impronta giusta](officina/prova-durezza.html): Brinell, Vickers, Rockwell, spessore minimo, distanza dal bordo
+- [Il pendolo e il freddo](officina/prova-resilienza.html): resilienza Charpy, transizione duttile-fragile
 - [L’albero dal disegno](officina/albero-tornito.html): tornitura, parametri di taglio, freccia, contropunta, tolleranza h9
 
 ## Come è fatta una missione
@@ -10,6 +13,9 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 3. **Calcola:** lo studente sceglie formula e dati. Il sito controlla impostazione, unità e conto. Non dà mai il risultato.
 4. **Tornio:** attrezzaggio, sicurezza, azzeramento, previsione, sgrossatura, misura, finitura.
 5. **Controlla:** misure e giudizio: buono, da riprendere, da scartare.
+
+Nelle prove sui materiali l’ordine cambia: leggi, prova, calcola, giudica. Il giudizio è conforme, non conforme o prova non valida.
+
 6. **Migliora:** stesso pezzo con un vincolo in più.
 
 Tre livelli: osservazione, calcolo guidato, calcolo libero. In verifica la guida è spenta.
@@ -25,12 +31,18 @@ Tre livelli: osservazione, calcolo guidato, calcolo libero. In verifica la guida
 | `punteggio.js` | pesi del punteggio |
 | `accesso.js`, `programma.js` | elenco delle lezioni e divisione per anno |
 
-Dopo una modifica: `node officina/test/albero-tornito.test.mjs` e `node officina/test/regole.test.mjs`.
+Dopo una modifica: `node officina/test/<nome della missione>.test.mjs` e `node officina/test/regole.test.mjs`.
 
 Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo da un indirizzo web.
 
 ## Semplificazioni dichiarate
 **L’albero dal disegno.** Un solo inserto per sgrossare e finire. Velocità di taglio, pressioni di taglio e limiti dell’inserto sono valori tipici, da confrontare con il manuale. La forza che piega il pezzo è il 40 % di quella di taglio. La freccia usa il diametro finito. La vibrazione parte da una freccia di 0,05 mm. La rugosità è quella teorica, peggiorata da velocità sbagliate e vibrazioni. Calore, refrigerante e cedimento della macchina non sono calcolati: c’è solo un piccolo gioco diverso per ogni pezzo. Le righe di lavorazione sono ingrandite.
+
+**Il certificato che non torna.** La curva è un modello: elastica, incrudimento, strizione. Limiti dei materiali tipici per diametri fra 16 e 40 mm. Velocità di prova fissa.
+
+**L’impronta giusta.** Una sola impronta invece di più impronte. L’effetto del bordo è indicativo. Campi di durezza tipici.
+
+**Il pendolo e il freddo.** Curva di transizione modellata, tre provini poco dispersi, riscaldamento fuori dalla vasca indicativo.
 
 La simulazione prepara al laboratorio, non sostituisce l’addestramento in officina.
 

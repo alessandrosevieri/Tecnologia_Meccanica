@@ -5,6 +5,36 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'prova-durezza': {
+    vedi: 'Un durometro: una tavola che sale, un penetratore e un comparatore.', capire: 'Come si sceglie la prova giusta e quando un’impronta vale.', serve: 'La durezza si misura su pezzi finiti, senza romperli: è il controllo più usato dopo un trattamento termico.',
+    passi: [
+      ['Leggere scala, campo e spessore.', 'La sigla dice penetratore e metodo.', 'Un numero di durezza senza sigla non serve.'],
+      ['Scegliere penetratore, carico e posizione.', 'L’impronta deve avere materiale sano attorno e sotto.', 'Troppo vicino al bordo o su un pezzo sottile il valore è falso.'],
+      ['Appoggiare e dare il carico.', 'Il tempo e il precarico rendono le prove confrontabili.', 'Mani lontane mentre la tavola sale.'],
+      ['Misurare l’impronta.', 'Due letture a 90° correggono una forma non perfetta.', 'Un errore piccolo sulla lettura pesa il doppio sulla durezza.'],
+      ['Calcolare e giudicare.', 'Prima lo spessore minimo, poi il campo del disegno.', 'Una durezza troppo alta non è un bene: il pezzo può essere fragile.']
+    ]
+  },
+  'prova-resilienza': {
+    vedi: 'Un pendolo pesante, due appoggi e una vasca fredda con tre provini.', capire: 'Perché un acciaio buono a temperatura ambiente può spezzarsi al freddo.', serve: 'Ponti, serbatoi, gru e navi lavorano anche d’inverno: l’acciaio deve restare tenace.',
+    passi: [
+      ['Leggere energia e temperatura.', 'La sigla J2 o K2 le contiene tutte e due.', 'Un valore senza temperatura non dice niente.'],
+      ['Preparare vasca, intaglio e mezzeria.', 'L’intaglio deve aprirsi sotto il colpo, in mezzo agli appoggi.', 'Tutto va preparato prima di prendere il provino freddo.'],
+      ['Fare il colpo a vuoto.', 'Misura l’energia persa per attrito.', 'Nessuno nel piano di oscillazione del pendolo.'],
+      ['Rompere tre provini.', 'La resilienza varia molto da un provino all’altro.', 'Fuori dalla vasca il provino si scalda: al massimo 5 secondi.'],
+      ['Calcolare e giudicare.', 'Conta la media, ma anche il valore più basso.', 'Un solo provino molto basso basta per fermare l’acciaio.']
+    ]
+  },
+  'prova-trazione': {
+    vedi: 'Una macchina che tira un provino e disegna la forza e l’allungamento.', capire: 'Come si controlla se un materiale è davvero quello dichiarato.', serve: 'Chi compra materiale riceve un certificato. Una prova dice se fidarsi.',
+    passi: [
+      ['Leggere i limiti della norma.', 'Rp0,2 e A hanno un minimo. Rm spesso ha anche un massimo.', 'Il valore dichiarato non è il limite: si confronta con la norma.'],
+      ['Preparare e serrare il provino.', 'L0 proporzionale permette di confrontare l’allungamento. La presa non deve scivolare né schiacciare.', 'Una cella troppo piccola ferma la prova.'],
+      ['Tirare fino alla rottura.', 'L’estensimetro vede i primi centesimi, poi si toglie.', 'Alla rottura il provino scatta: riparo chiuso e occhiali.'],
+      ['Tracciare la parallela allo 0,2 %.', 'Dà la forza che lascia una deformazione permanente piccola e ben definita.', 'Lo 0,2 % è di L0, non 0,2 mm.'],
+      ['Calcolare e giudicare.', 'Le tensioni si calcolano sull’area iniziale. Basta un valore fuori per fermare il lotto.', 'Prima si controlla se la prova è valida.']
+    ]
+  },
   'albero-tornito': {
     vedi: 'Un tornio parallelo con una barra nel mandrino e un inserto in metallo duro.', capire: 'Come si arriva dalla barra alla quota del disegno, senza buttare il pezzo.', serve: 'È il lavoro di ogni officina: leggere, attrezzare, tagliare, misurare, correggere.',
     // [il lavoro, perché, attenzione, solo con i calcoli]

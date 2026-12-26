@@ -74,3 +74,5 @@ export const SCHEDE = [
   { t: 'Sicurezza al tornio', d: 'Chiave tolta dal mandrino, guanti tolti, occhiali messi, riparo chiuso, pezzo bloccato. Si misura solo a mandrino fermo. I trucioli si tolgono con il gancio, mai con le mani.', f: '' },
   { t: 'Che cosa abbiamo semplificato', d: 'Un solo inserto per sgrossare e finire. Velocità, pressioni di taglio e limiti dell’inserto sono valori tipici: confrontali con il manuale. La freccia usa il diametro finito. La vibrazione parte da una freccia di 0,05 mm. Refrigerante, calore e cedimento della macchina non sono calcolati: c’è solo un piccolo gioco, diverso per ogni pezzo. Il pezzo è mostrato più grande del vero. Non sostituisce l’addestramento con il docente.', f: '' }
 ];
+// Filtri per scegliere i dati di una prova: [etichetta, { valore: nome }, incarico => valore]
+export const FILTRI = [['Materiale', Object.fromEntries(Object.entries(DATI.materiali).map(([k, m]) => [k, m.nome])), i => i.mat], ['Pezzo', { corto: 'Corto: basta il mandrino', lungo: 'Lungo: serve la contropunta' }, i => i.snello ? 'lungo' : 'corto']];
