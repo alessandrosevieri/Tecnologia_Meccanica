@@ -47,7 +47,7 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 La simulazione prepara al laboratorio, non sostituisce l’addestramento in officina.
 
 ## Dati e privacy
-Nessun account. Sul dispositivo restano solo livello, lavori fatti, soprannome facoltativo e segnalazioni. Fa eccezione la fine di una verifica: nome, classe e risultato vanno a chi l’ha creata, solo quando lo studente consegna. La consegna usa il modulo comune `https://alessandrosevieri.github.io/consegna.js`, importato da quell’indirizzo. Il punteggio nel link di una sfida si può falsificare: va bene per giocare, non per i voti.
+Nessun account. Sul dispositivo restano solo livello, lavori fatti, soprannome facoltativo e segnalazioni. Le segnalazioni arrivano anche in un foglio di chi cura il sito, senza nome: dal sito il foglio non si può leggere. Fa eccezione la fine di una verifica: nome, classe e risultato vanno a chi l’ha creata, solo quando lo studente consegna. La consegna usa il modulo comune `https://alessandrosevieri.github.io/consegna.js`, importato da quell’indirizzo. Il punteggio nel link di una sfida si può falsificare: va bene per giocare, non per i voti.
 
 I nomi dei dati salvati nel browser cominciano con `tecmec.`.
 

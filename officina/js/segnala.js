@@ -1,11 +1,11 @@
 // «Segnala un problema»: un pulsante in ogni pagina e due cartelle separate, «lezioni» e «compiti».
 // Ogni segnalazione parte da sola verso il foglio Google di chi cura il sito. Se manca la rete resta sul dispositivo e riparte dopo. Nessun nome e nessun dato personale.
 // L'indirizzo del foglio serve solo ad aggiungere righe: da qui il foglio non si può leggere. In prova, sul computer, si usa un indirizzo finto.
-const PROVA = ['localhost', '127.0.0.1'].includes(globalThis.location?.hostname), INDIRIZZO = '', FOGLIO = PROVA && INDIRIZZO ? '/foglio-prova' : INDIRIZZO;      // INDIRIZZO: quello del foglio Google. Vuoto = le segnalazioni restano sul dispositivo e partono da sole quando il foglio ci sarà
+const PROVA = ['localhost', '127.0.0.1'].includes(globalThis.location?.hostname), INDIRIZZO = 'https://script.google.com/macros/s/AKfycbyC7gagHGE67DXi6Sjsak9l22AodSxTfmoXJBFE4Bkq-coSpiSHFgnfebyMZt7ycyNiIg/exec', FOGLIO = PROVA && INDIRIZZO ? '/foglio-prova' : INDIRIZZO;      // INDIRIZZO: quello del foglio Google. Vuoto = le segnalazioni restano sul dispositivo
 export const CARTELLE = { lezioni: 'Lezioni ed esercitazioni', compiti: 'Compiti e verifiche' };
 export const TIPI = { dato: 'Un dato o una quota è sbagliata', risultato: 'Mi dà errore, ma secondo me è giusto', testo: 'Una frase non si capisce', guasto: 'Qualcosa non funziona', idea: 'Una proposta' };
 export const ESITI = { nuova: 'Da vedere', ragione: 'Ha ragione', torto: 'Non ha ragione', dubbio: 'Da approfondire' };
-export const VERSIONE = '2026-12-26e', MAX = 400;
+export const VERSIONE = '2026-12-26f', MAX = 400;
 const CHI = 'tecmec.segnalazioni', $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 let copia = null;                                                                                  // se il browser non conserva niente, valgono per questa pagina
 export const leggi = () => { try { const v = JSON.parse(localStorage.getItem(CHI)); if (Array.isArray(v)) return v.map(pulita).filter(Boolean); } catch { /* si usa la copia */ } return copia || []; };
