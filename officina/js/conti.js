@@ -1,5 +1,5 @@
 // Controllo dei calcoli: dice se l'errore è di impostazione, di unità o di conto. Non dà mai il risultato.
-export const FATT = { g: 1, kg: 1000, mm: 1, cm: 10, m: 1000, 'µm': .001, passate: 1, discese: 1, '': 1, N: 1, kN: 1000, 'N/mm²': 1, MPa: 1, kW: 1, W: .001, s: 1, min: 60, 'giri/min': 1, 'm/min': 1, 'mm/giro': 1, 'mm/min': 1, '°': 1, '%': 1, 'mm²': 1, '°C': 1, J: 1, 'J/cm²': 1, HBW: 1, HV: 1, HRC: 1 };
+export const FATT = { g: 1, kg: 1000, mm: 1, cm: 10, m: 1000, 'µm': .001, passate: 1, discese: 1, '': 1, N: 1, kN: 1000, 'N/mm²': 1, MPa: 1, kW: 1, W: .001, s: 1, h: 1, min: 60, 'giri/min': 1, 'm/min': 1, 'mm/giro': 1, 'mm/min': 1, '°': 1, '%': 1, 'mm²': 1, '°C': 1, J: 1, 'J/cm²': 1, HBW: 1, HV: 1, HRC: 1 };
 export const leggi = s => { s = String(s).trim().replace(/\s/g, '').replace(',', '.').replace('−', '-'); return /^-?\d*\.?\d+$/.test(s) ? +s : NaN; };
 const vicino = (a, b, t = .004) => Math.abs(a - b) <= t * Math.abs(b) + 1e-9;
 // tipo: ok | vuoto | unita | impostazione | conto

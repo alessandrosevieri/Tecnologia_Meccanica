@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'strato-cementato': {
+    vedi: 'Un forno a gas, una provetta e un microdurometro.', capire: 'Come si rende dura solo la pelle di un pezzo, e come si misura quanto è spessa.', serve: 'Ingranaggi, camme e perni lavorano così: superficie che non si consuma e cuore che non si spezza.',
+    passi: [
+      ['Leggere profondità, sovrametallo e durezza.', 'La profondità è un campo. La rettifica ne toglierà una parte.', 'Dimenticare il sovrametallo lascia lo strato troppo sottile.'],
+      ['Calcolare ore, limite e impronte.', 'La profondità cresce con la radice del tempo.', 'Il doppio di profondità costa quattro volte le ore.', 1],
+      ['Trattare pezzo e provetta.', 'La provetta è dello stesso acciaio e fa lo stesso ciclo: si taglia quella, non il pezzo.', 'Prima del gas il forno si lava con azoto.'],
+      ['Fare la fila di impronte.', 'Ogni impronta deve cadere in metallo non disturbato.', 'Troppo vicino al bordo o fra loro, i valori sono falsi.'],
+      ['Leggere la curva e giudicare.', 'La profondità è dove la durezza taglia il limite.', 'Uno strato troppo profondo non si toglie: rende fragile il dente.']
+    ]
+  },
   'tempra-rinvenimento': {
     vedi: 'Un forno, tre modi di raffreddare e un perno d’acciaio.', capire: 'Come lo stesso acciaio può diventare tenero, durissimo o tenace.', serve: 'Alberi, perni e bulloni importanti sono bonificati: da questo dipende se reggono o si spezzano.',
     passi: [

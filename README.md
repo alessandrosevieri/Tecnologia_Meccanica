@@ -6,6 +6,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [L’impronta giusta](officina/prova-durezza.html): Brinell, Vickers, Rockwell, spessore minimo, distanza dal bordo
 - [Il pendolo e il freddo](officina/prova-resilienza.html): resilienza Charpy, transizione duttile-fragile
 - [Dal forno al bagno](officina/tempra-rinvenimento.html): tempra, temprabilità, martensite, rinvenimento, bonifica
+- [Duro fuori, tenace dentro](officina/strato-cementato.html): cementazione, nitrurazione, microdurezza, CHD e NHD
 - [Il comparatore bugiardo](officina/perno-comparatore.html): blocchetti, comparatore, tolleranze ISO, cilindricità, temperatura
 - [L’albero dal disegno](officina/albero-tornito.html): tornitura, parametri di taglio, freccia, contropunta, tolleranza h9
 - [La cava in quota](officina/cava-fresata.html): fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9
@@ -53,6 +54,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **Il pendolo e il freddo.** Curva di transizione modellata, tre provini poco dispersi, riscaldamento fuori dalla vasca indicativo.
 
 **Dal forno al bagno.** Ac3, velocità critiche, tabelle di rinvenimento e coefficienti dei bagni sono valori tipici. Il cuore si raffredda con una legge semplice. Deformazioni, decarburazione e tensioni residue non sono calcolate. Il tempo è accelerato.
+
+**Duro fuori, tenace dentro.** Coefficienti di diffusione, durezze e limiti sono valori tipici. La curva di durezza è un modello regolare. Tempra e rinvenimento dopo la cementazione sono automatici. Strato bianco e austenite residua non sono calcolati.
 
 **Il comparatore bugiardo.** Polvere e aria fra i blocchetti hanno un effetto fisso. La cilindricità è stimata con tre diametri. Lo spostamento del perno è ingrandito. Il calore delle mani non è calcolato.
 
