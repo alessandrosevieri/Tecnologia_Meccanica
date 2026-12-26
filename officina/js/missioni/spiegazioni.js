@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'ferro-carbonio': {
+    vedi: 'Il diagramma ferro-carbonio, un forno e un microscopio.', capire: 'Come cambiano i grani dell’acciaio con temperatura e carbonio.', serve: 'Spiega tutti i trattamenti termici, e permette di riconoscere una barra senza cartellino.',
+    passi: [
+      ['Leggere la bolla.', 'La sigla promette un campo di carbonio.', 'Una barra bonificata non mostra la perlite: va prima ricotta.'],
+      ['Calcolare temperatura, leva e limiti.', 'La leva dice quanta parte dell’acciaio è diventata grano scuro.', 'La parte cercata sta sul braccio opposto.', 1],
+      ['Scaldare, mantenere, raffreddare.', 'Sopra A3 si cancella la struttura vecchia. Scendendo piano nasce quella del diagramma.', 'Un raffreddamento troppo svelto cambia i grani.'],
+      ['Contare i punti.', 'La parte di punti nel grano scuro è uguale alla parte di area.', 'Un campo solo inganna: se ne contano diversi.'],
+      ['Giudicare la barra.', 'Troppi punti vuol dire troppo carbonio, pochi vuol dire poco.', 'È un controllo rapido: la conferma è l’analisi chimica.']
+    ]
+  },
   'strato-cementato': {
     vedi: 'Un forno a gas, una provetta e un microdurometro.', capire: 'Come si rende dura solo la pelle di un pezzo, e come si misura quanto è spessa.', serve: 'Ingranaggi, camme e perni lavorano così: superficie che non si consuma e cuore che non si spezza.',
     passi: [
