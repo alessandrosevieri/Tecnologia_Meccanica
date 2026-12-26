@@ -7,6 +7,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Il pendolo e il freddo](officina/prova-resilienza.html): resilienza Charpy, transizione duttile-fragile
 - [L’albero dal disegno](officina/albero-tornito.html): tornitura, parametri di taglio, freccia, contropunta, tolleranza h9
 - [La cava in quota](officina/cava-fresata.html): fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9
+- [Il foro H7](officina/foro-alesato.html): foratura, alesatura, sovrametallo, scarico dei trucioli, calibro passa/non passa
 
 ## Come è fatta una missione
 1. **Prova iniziale:** la mano è subito sulla macchina, per scoprire un errore vero.
@@ -40,6 +41,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **L’albero dal disegno.** Un solo inserto per sgrossare e finire. Velocità di taglio, pressioni di taglio e limiti dell’inserto sono valori tipici, da confrontare con il manuale. La forza che piega il pezzo è il 40 % di quella di taglio. La freccia usa il diametro finito. La vibrazione parte da una freccia di 0,05 mm. La rugosità è quella teorica, peggiorata da velocità sbagliate e vibrazioni. Calore, refrigerante e cedimento della macchina non sono calcolati: c’è solo un piccolo gioco diverso per ogni pezzo. Le righe di lavorazione sono ingrandite.
 
 **La cava in quota.** Cava aperta alle estremità. Velocità, avanzamenti per dente, pressioni di taglio e passata massima sono valori tipici. Il visualizzatore elimina il gioco delle viti. La rugosità dei fianchi è indicativa. Vibrazioni, calore e trucioli nella cava non sono calcolati. Nella scena lo sbandamento del cercatore è ingrandito.
+
+**Il foro H7.** Velocità, sovrametallo e discesa massima sono valori tipici. L’allargamento della punta è indicativo, l’avanzamento è fisso. La posizione è già tracciata e bulinata. La piastra è mostrata in sezione.
 
 **Il certificato che non torna.** La curva è un modello: elastica, incrudimento, strizione. Limiti dei materiali tipici per diametri fra 16 e 40 mm. Velocità di prova fissa.
 

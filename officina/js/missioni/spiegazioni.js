@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'foro-alesato': {
+    vedi: 'Un trapano a colonna. La piastra è in sezione: si vede dentro il foro.', capire: 'Perché per un foro preciso servono più utensili e perché ognuno si usa in modo diverso.', serve: 'Spine, perni e cuscinetti entrano solo in fori precisi. Il tampone si usa ogni giorno nel controllo di serie.',
+    passi: [
+      ['Leggere diametro, tolleranza e spessore.', 'H7 dice quanto può essere più grande il foro. Lo spessore dice quanto scendere.', 'Un foro H7 non può mai essere più piccolo della quota.'],
+      ['Calcolare punte, giri, corsa e discese.', 'Ogni utensile ha il suo diametro e la sua velocità.', 'Usare per l’alesatore la velocità della punta strappa la superficie.', 1],
+      ['Centrare e fare il foro guida.', 'Il centro impedisce alla punta di scivolare. Il foro guida toglie il lavoro al centro della punta grossa.', 'Pezzo sempre bloccato: se la punta si incastra, lo fa girare.'],
+      ['Allargare, scaricando i trucioli.', 'Rilasciando la leva la punta torna fuori e porta via i trucioli.', 'I trucioli fermi nelle scanalature spezzano la punta.'],
+      ['Alesare in una discesa sola e controllare.', 'L’alesatore toglie pochi decimi e dà misura e superficie. Il tampone dice subito se il foro è buono.', 'Se l’alesatore si ferma a metà lascia una riga.']
+    ]
+  },
   'cava-fresata': {
     vedi: 'Una fresatrice verticale con morsa, cercatore di spigoli e fresa a candela.', capire: 'Come si mette una cava nel punto giusto e come si porta in tolleranza la larghezza.', serve: 'Chiavette, guide e scorrimenti funzionano solo se la cava è precisa. L’origine pezzo si prende così anche sulle macchine CNC.',
     passi: [

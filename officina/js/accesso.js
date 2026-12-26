@@ -4,7 +4,8 @@ export const LEZIONI = [
   { id: 'prova-durezza', titolo: 'L’impronta giusta', sotto: 'Scegli penetratore e carico, misura l’impronta e giudica il pezzo.', temi: 'Durezza Brinell, Vickers, Rockwell, spessore minimo', url: 'officina/prova-durezza.html' },
   { id: 'prova-resilienza', titolo: 'Il pendolo e il freddo', sotto: 'Raffredda i provini, sgancia il pendolo e scopri se l’acciaio diventa fragile.', temi: 'Resilienza Charpy, transizione duttile-fragile', url: 'officina/prova-resilienza.html' },
   { id: 'albero-tornito', titolo: 'L’albero dal disegno', sotto: 'Attrezza il tornio, azzera, sgrossa, misura e porta l’albero a quota.', temi: 'Tornitura, parametri di taglio, freccia, contropunta, tolleranza h9', url: 'officina/albero-tornito.html' },
-  { id: 'cava-fresata', titolo: 'La cava in quota', sotto: 'Trova lo spigolo, sgrossa, misura e allarga una cava fino alla quota.', temi: 'Fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9', url: 'officina/cava-fresata.html' }
+  { id: 'cava-fresata', titolo: 'La cava in quota', sotto: 'Trova lo spigolo, sgrossa, misura e allarga una cava fino alla quota.', temi: 'Fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9', url: 'officina/cava-fresata.html' },
+  { id: 'foro-alesato', titolo: 'Il foro H7', sotto: 'Fora scaricando i trucioli, alesa in un colpo solo e controlla con il tampone.', temi: 'Foratura, alesatura, sovrametallo, tolleranza H7, calibro passa/non passa', url: 'officina/foro-alesato.html' }
 ];
 const Q = new URLSearchParams(location.search), noto = id => LEZIONI.some(l => l.id === id);
 // La scelta del docente viaggia nel link: «a.b_20270120» = la lezione a subito, la b dal 20 gennaio 2027.
