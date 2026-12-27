@@ -1,0 +1,12 @@
+// Reparto di fonderia: due staffe con la sabbia, bacino, materozza, siviera appesa. mm × KF.
+import { THREE, mat, scatola, cilindro, anello } from './utili.js';
+import { BANCO } from './stanza.js';
+export class Fonderia {
+  constructor(s) {
+    const g = this.g = new THREE.Group(); g.position.y = BANCO; s.add(g); const sab = new THREE.MeshStandardMaterial({ color: 0x8a6d49, roughness: 1 }); for (const [y, c] of [[.12, mat.telaio], [.345, mat.telaio]]) { for (const z of [-.3, .3]) scatola(g, c, 1.02, .2, .03, 0, y, z, .006); for (const x of [-.5, .5]) scatola(g, c, .03, .2, .6, x, y, 0, .006); for (const x of [-.56, .56]) cilindro(g, mat.acciaio, .018, .1, x, y, 0, 'x'); } scatola(g, sab, .97, .43, .57, 0, .225, 0, 0);
+    cilindro(g, sab, .085, .09, -.32, .485, 0, 'y', .1); this.met = new THREE.MeshStandardMaterial({ color: 0x241c14, roughness: .6 }); cilindro(g, this.met, .062, .004, -.32, .5315, 0, 'y', .062); this.mat = new THREE.Group(); this.mat.position.set(.02, .44, 0); g.add(this.mat); this.man = anello(this.mat, new THREE.MeshStandardMaterial({ color: 0xd8cdb8, roughness: .9 }), .085, .016, 0, .006, 0, 'y'); this.b = cilindro(this.mat, this.met, .07, .006, 0, .003, 0, 'y');
+    for (const [x, z] of [[.3, .15], [.36, -.12], [-.1, -.2]]) cilindro(g, mat.scuro, .012, .004, x, .4415, z);
+    const v = this.siv = new THREE.Group(); v.position.set(-.62, .84, 0); g.add(v); const L = new THREE.Mesh(new THREE.CylinderGeometry(.17, .13, .3, 36, 1, true), new THREE.MeshStandardMaterial({ color: 0x59646a, metalness: .5, roughness: .55, side: THREE.DoubleSide })); L.castShadow = true; v.add(L); cilindro(v, mat.scuro, .13, .02, 0, -.14, 0); this.liq = new THREE.Mesh(new THREE.CylinderGeometry(.155, .155, .01, 36), new THREE.MeshStandardMaterial({ color: 0xff9d3c, emissive: 0xff7a1a, emissiveIntensity: 1.1 })); this.liq.position.y = .08; v.add(this.liq); for (const z of [-.19, .19]) { cilindro(v, mat.acciaio, .02, .06, 0, .03, z, 'z'); scatola(v, mat.acciaio, .03, .5, .014, 0, .27, z * 1.1, .004); } scatola(v, mat.acciaio, .04, .03, .46, 0, .52, 0, .006); cilindro(v, mat.scuro, .012, .5, 0, .78, 0);
+  }
+  stato({ D = 0, due = false, pieno = false, caldo = false, siviera = true }) { this.mat.visible = D > 0; const k = Math.max(.5, D / 70); this.mat.scale.set(k, 1, k); this.man.visible = due; this.siv.visible = siviera; this.liq.visible = !pieno; this.met.color.set(pieno ? (caldo ? 0xff9d3c : 0x9fa9ad) : 0x241c14); this.met.emissive.set(caldo && pieno ? 0xff7a1a : 0); }
+}

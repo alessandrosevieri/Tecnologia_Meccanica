@@ -6,6 +6,7 @@ import { semi, celle, area } from './fisica/voronoi.js';
 import { dado } from './fisica/casuale.js';
 import { schedaLab } from './disegno/scheda-lab.js';
 import { micro, diagramma, vive, daY } from './disegno/micrografia.js';
+import { tieniDito } from './tocco.js';
 import { stanza } from './grafica/stanza.js';
 import { Forno, PB, FX, FY } from './grafica/forno.js';
 import { Microscopio } from './grafica/microscopio.js';
@@ -67,7 +68,7 @@ const Z = {
   riprendi: S => { if (S.m.f === 1 && S.m.fr) { S.m.fr = 0; S.m.T = S.T0; } }, riprendiPezzo(C) { Object.assign(C.S.m, { f: 3, campo: 0, rinuncia: 0, segni: vuoti() }); },
   ascolta(C) {
     let g = null; const muovi = e => { const s = $('.fec.muovi'); if (!s) { g = null; return; } const r = s.getBoundingClientRect(), k = Math.min(r.width / 146, r.height / 188), T = daY((e.clientY - r.top - (r.height - 188 * k) / 2) / k); if (C.S.scheda === 'inizio') iniT(C, Math.min(C.S.ini.T, T)); else temp(C, 5 * Math.round(T / 5)); }, segna = n => { const s = C.S.m.segni[C.S.m.campo], j = s.indexOf(n); if (j < 0) s.push(n); else s.splice(j, 1); s.sort((a, b) => a - b); Su.tocco(.3); C.salva(); C.disegna(); };
-    document.addEventListener('pointerdown', e => { if (e.target.closest?.('.fec.muovi')) { g = 1; e.preventDefault(); muovi(e); } }); addEventListener('pointermove', e => g && muovi(e)); for (const n of ['pointerup', 'pointercancel']) addEventListener(n, () => { if (g) { g = null; C.salva(); C.disegna(); } });
+    document.addEventListener('pointerdown', e => { if (e.target.closest?.('.fec.muovi')) { g = 1; e.preventDefault(); tieniDito(e); muovi(e); } }); addEventListener('pointermove', e => g && muovi(e)); for (const n of ['pointerup', 'pointercancel']) addEventListener(n, () => { if (g) { g = null; C.salva(); C.disegna(); } });
     document.addEventListener('click', e => { const n = e.target.closest?.('.nodo'); if (n && C.S.scheda === 'lavora' && C.S.m.f === 3) segna(+n.dataset.n); }); document.addEventListener('keydown', e => { const n = e.target.closest?.('.nodo'); if (!n || !(e.key === ' ' || e.key === 'Enter')) return; e.preventDefault(); const j = +n.dataset.n; segna(j); $(`.nodo[data-n="${j}"]`)?.focus({ preventScroll: true }); });
   },
   prese: [], crea(s) { const O = { banco: stanza(s), fo: new Forno(s), mi: new Microscopio(s) }; for (const q of Object.values(O.fo.vas)) q.visible = false; return O; },

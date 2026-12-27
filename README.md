@@ -6,9 +6,11 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [L’impronta giusta](officina/prova-durezza.html): Brinell, Vickers, Rockwell, spessore minimo, distanza dal bordo
 - [Il pendolo e il freddo](officina/prova-resilienza.html): resilienza Charpy, transizione duttile-fragile
 - [Gli atomi in fila](officina/reticolo-cristallino.html): celle cristalline, densità teorica, piani di scorrimento
+- [Il grano al microscopio](officina/grano-microscopio.html): preparazione metallografica, indice G, metodo delle intercette
 - [L’acciaio che cambia dentro](officina/ferro-carbonio.html): diagramma ferro-carbonio, regola della leva, ricottura, conteggio dei punti
 - [Dal forno al bagno](officina/tempra-rinvenimento.html): tempra, temprabilità, martensite, rinvenimento, bonifica
 - [Duro fuori, tenace dentro](officina/strato-cementato.html): cementazione, nitrurazione, microdurezza, CHD e NHD
+- [Il getto con il buco](officina/getto-materozza.html): fonderia in sabbia, modulo, materozza, ritiro del modello
 - [Il comparatore bugiardo](officina/perno-comparatore.html): blocchetti, comparatore, tolleranze ISO, cilindricità, temperatura
 - [L’albero dal disegno](officina/albero-tornito.html): tornitura, parametri di taglio, freccia, contropunta, tolleranza h9
 - [La cava in quota](officina/cava-fresata.html): fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9
@@ -58,6 +60,10 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **Dal forno al bagno.** Ac3, velocità critiche, tabelle di rinvenimento e coefficienti dei bagni sono valori tipici. Il cuore si raffredda con una legge semplice. Deformazioni, decarburazione e tensioni residue non sono calcolate. Il tempo è accelerato.
 
 **Gli atomi in fila.** Gli atomi sono palline e il metallo è puro e senza difetti. La forza di scorrimento è un confronto, non una misura.
+
+**Il grano al microscopio.** I grani sono disegnati e le linee sono poche: una prova vera conta almeno 50 bordi su più campi. Tempi di spianatura abbreviati, tempi d’attacco tipici.
+
+**Il getto con il buco.** Si calcola solo la parte grossa. Volume e distanza di alimentazione della materozza non sono verificati. Temperature, ritiri e coefficienti sono valori tipici.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

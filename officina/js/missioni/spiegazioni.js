@@ -5,6 +5,26 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'getto-materozza': {
+    vedi: 'Uno stampo di sabbia tagliato a metà e una siviera di metallo liquido.', capire: 'Perché un getto può avere un buco dentro e come si evita.', serve: 'Blocchi motore, pompe e valvole nascono così: un vuoto nascosto li fa rompere.',
+    passi: [
+      ['Leggere il disegno.', 'La parte grossa si raffredda per ultima, il braccio per primo.', 'La misura del disegno è quella a freddo.'],
+      ['Calcolare modulo, materozza e modello.', 'Il modulo dice quanto a lungo un pezzo resta liquido.', 'La materozza deve restare liquida dopo il pezzo.', 1],
+      ['Preparare lo stampo.', 'La materozza va sulla parte che si solidifica per ultima.', 'Umidità e metallo liquido esplodono: lo stampo va asciutto.'],
+      ['Colare.', 'Con il bacino pieno la scoria galleggia e resta fuori.', 'La siviera si vuota: va inclinata sempre di più.'],
+      ['Controllare.', 'Il buco deve essere nella materozza, che si taglia via.', 'Un getto si guarda anche dentro.']
+    ]
+  },
+  'grano-microscopio': {
+    vedi: 'Carte abrasive, una goccia d’acido e un microscopio.', capire: 'Come si rendono visibili i grani di un metallo e come si misurano.', serve: 'Dal grano dipendono resistenza, tenacità e aspetto dopo lo stampaggio.',
+    passi: [
+      ['Leggere la richiesta.', 'L’indice G dice quanto è piccolo il grano.', 'G alto vuol dire grano fine.'],
+      ['Calcolare i limiti.', 'Dal grano più grosso e da quello più fine si trova quanti bordi aspettarsi.', 'Sull’immagine le misure sono ingrandite.', 1],
+      ['Spianare e lucidare.', 'Ogni carta cancella i graffi della precedente.', 'Girando di 90° si vede quando sono spariti.'],
+      ['Attaccare e mettere a fuoco.', 'L’acido scava i bordi. Troppo poco non si vedono, troppo annerisce.', 'Occhiali, guanti e cappa.'],
+      ['Contare e giudicare.', 'Più bordi sulla stessa linea, più il grano è piccolo.', 'Un graffio scambiato per un bordo falsa la prova.']
+    ]
+  },
   'reticolo-cristallino': {
     vedi: 'Una cella di atomi che si gira con un dito, e una bilancia.', capire: 'Come sono disposti gli atomi nei metalli e perché questo decide densità e deformabilità.', serve: 'Spiega perché rame e alluminio si imbutiscono bene, e l’acciaio al freddo può spezzarsi.',
     passi: [
