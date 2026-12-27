@@ -12,6 +12,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Duro fuori, tenace dentro](officina/strato-cementato.html): cementazione, nitrurazione, microdurezza, CHD e NHD
 - [Il getto con il buco](officina/getto-materozza.html): fonderia in sabbia, modulo, materozza, ritiro del modello
 - [La lamiera che si crepa](officina/laminazione-passate.html): riduzioni, passate, forza di laminazione, incrudimento e ricottura; l’estrusione è descritta nelle schede
+- [Lo stampo non pieno](officina/stampaggio-maglio.html): spezzone, temperatura, energia del colpo, difetti di stampaggio
 - [Il comparatore bugiardo](officina/perno-comparatore.html): blocchetti, comparatore, tolleranze ISO, cilindricità, temperatura
 - [L’albero dal disegno](officina/albero-tornito.html): tornitura, parametri di taglio, freccia, contropunta, tolleranza h9
 - [La cava in quota](officina/cava-fresata.html): fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9
@@ -67,6 +68,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **Il getto con il buco.** Si calcola solo la parte grossa. Volume e distanza di alimentazione della materozza non sono verificati. Temperature, ritiri e coefficienti sono valori tipici.
 
 **La lamiera che si crepa.** Una resistenza media sola per ogni lega, allargamento trascurato. Limiti, attrito e rigidezza sono valori tipici. L’estrusione è solo descritta.
+
+**Lo stampo non pieno.** La forma è uguale per tutti i pezzi. Deformazione media, bava ammessa, temperature e resistenze a caldo sono valori tipici.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

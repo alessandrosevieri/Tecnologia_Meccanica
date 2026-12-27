@@ -38,3 +38,5 @@ body:has(.doppio) .viste{display:none}.doppio{position:relative;display:flex;jus
 .doppio .get{background:none!important;border:0!important;box-shadow:none!important}
 /* Laminazione */
 .doppio.uno .lami{width:100%;height:100%}.lami{background:none!important;border:0!important}.lami text{font:600 8px system-ui,sans-serif;fill:#c9d1d4}.lami.muovi{touch-action:none;cursor:ew-resize}.lami .fr{fill:none;stroke:#f29a2e;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+/* Stampaggio */
+.doppio.uno .stam{width:100%;height:100%}.stam{background:none!important;border:0!important}.stam.muovi{touch-action:none;cursor:ns-resize}.stam .fr{fill:none;stroke:#f29a2e;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}

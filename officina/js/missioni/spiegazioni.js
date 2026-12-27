@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'stampaggio-maglio': {
+    vedi: 'Due stampi tagliati a metà, un maglio e un pezzo rovente.', capire: 'Come il metallo caldo riempie uno stampo e perché a volte resta un vuoto.', serve: 'Bielle, ganci, chiavi e mozzi si fanno così: sono più tenaci di un pezzo fuso.',
+    passi: [
+      ['Leggere volume, bava e temperature.', 'Il pezzo ha un volume preciso, la bava si aggiunge.', 'Ogni lega ha un minimo e un massimo.'],
+      ['Calcolare spezzone, energia e colpi.', 'Lo stesso volume può essere corto e grosso o lungo e sottile.', 'Troppo snello si piega.', 1],
+      ['Tagliare e scaldare.', 'Vicino al massimo il metallo resiste di meno.', 'Oltre il massimo brucia e non si recupera.'],
+      ['Battere.', 'Ogni colpo dà un po’ dell’energia che serve. Intanto il pezzo si raffredda.', 'Sotto il minimo si crepa: si torna in forno.'],
+      ['Controllare.', 'Spigoli pieni, bava sottile, superficie sana.', 'Se manca solo energia si ribatte. Se manca metallo no.']
+    ]
+  },
   'laminazione-passate': {
     vedi: 'Due cilindri che schiacciano una lamiera, o un filo tirato in una filiera.', capire: 'Come si deforma un metallo a freddo e perché ogni tanto va ricotto.', serve: 'Lamiere, nastri, fili e profilati nascono così.',
     passi: [
