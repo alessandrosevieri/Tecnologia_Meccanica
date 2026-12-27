@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'ultrasuoni-eco': {
+    vedi: 'Un blocco pieno, una sonda e uno schermo con tre eco.', capire: 'Come il ritardo di un’eco dice dove si trova un difetto.', serve: 'Si controllano così rotaie, ganci, saldature e assali.',
+    passi: [
+      ['Leggere spessore e limite.', 'Il limite vale per la lunghezza del difetto.', 'Lo spessore dice dove aspettarsi l’eco di fondo.'],
+      ['Calcolare onda, campo vicino, tempi.', 'Il suono va e torna: la strada è doppia.', 'Un difetto più piccolo di mezza onda non si vede.', 1],
+      ['Tarare lo strumento.', 'La profondità si ricava dalla velocità del suono.', 'Velocità sbagliata, profondità sbagliate.'],
+      ['Trovare l’eco e i suoi bordi.', 'Al bordo passa mezzo fascio: l’eco si dimezza.', 'Senza gel non passa niente.'],
+      ['Confermare con la lastra e giudicare.', 'Due metodi diversi, stessa risposta.', 'Con i raggi X: cabina chiusa, zona libera, dosimetro.']
+    ]
+  },
   'liquidi-magneto': {
     vedi: 'Un pezzo che sembra sano, una bomboletta rossa e una bianca.', capire: 'Come si fa vedere una cricca larga pochi millesimi.', serve: 'Sterzi, ganci e alberi si controllano così prima che si rompano.',
     passi: [

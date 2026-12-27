@@ -21,6 +21,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Il cordone pieno di pori](officina/saldatura-mag.html): MIG/MAG, gola del cordone, velocità, apporto termico, difetti
 - [La cricca del giorno dopo](officina/preriscaldo-cricca.html): carbonio equivalente, preriscaldo, fiamma ossiacetilenica, TIG, cricca a freddo
 - [La cricca invisibile](officina/liquidi-magneto.html): liquidi penetranti, magnetoscopia, limiti di accettabilità, intervallo fra i controlli
+- [L’eco nel pezzo](officina/ultrasuoni-eco.html): ultrasuoni, lunghezza d’onda, campo vicino, metodo −6 dB, radiografia
 - [Il foro H7](officina/foro-alesato.html): foratura, alesatura, sovrametallo, scarico dei trucioli, calibro passa/non passa
 
 ## Come è fatta una missione
@@ -85,6 +86,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **La cricca del giorno dopo.** Composizioni tipiche, formula scolastica di Séférian, cricca certa quando manca una condizione. Il riscaldo dura pochi secondi.
 
 **La cricca invisibile.** I minuti di attesa passano in pochi secondi. Limiti arrotondati, crescita della cricca costante, regola pratica per il freddo.
+
+**L’eco nel pezzo.** Un solo difetto piatto, fascio di larghezza costante, limite sulla sola lunghezza. Velocità del suono tipiche.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 
