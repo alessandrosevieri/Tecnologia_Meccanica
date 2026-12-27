@@ -5,6 +5,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Il certificato che non torna](officina/prova-trazione.html): prova di trazione, Rp0,2, Rm, allungamento, certificati
 - [L’impronta giusta](officina/prova-durezza.html): Brinell, Vickers, Rockwell, spessore minimo, distanza dal bordo
 - [Il pendolo e il freddo](officina/prova-resilienza.html): resilienza Charpy, transizione duttile-fragile
+- [Gli atomi in fila](officina/reticolo-cristallino.html): celle cristalline, densità teorica, piani di scorrimento
 - [L’acciaio che cambia dentro](officina/ferro-carbonio.html): diagramma ferro-carbonio, regola della leva, ricottura, conteggio dei punti
 - [Dal forno al bagno](officina/tempra-rinvenimento.html): tempra, temprabilità, martensite, rinvenimento, bonifica
 - [Duro fuori, tenace dentro](officina/strato-cementato.html): cementazione, nitrurazione, microdurezza, CHD e NHD
@@ -55,6 +56,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **Il pendolo e il freddo.** Curva di transizione modellata, tre provini poco dispersi, riscaldamento fuori dalla vasca indicativo.
 
 **Dal forno al bagno.** Ac3, velocità critiche, tabelle di rinvenimento e coefficienti dei bagni sono valori tipici. Il cuore si raffredda con una legge semplice. Deformazioni, decarburazione e tensioni residue non sono calcolate. Il tempo è accelerato.
+
+**Gli atomi in fila.** Gli atomi sono palline e il metallo è puro e senza difetti. La forza di scorrimento è un confronto, non una misura.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

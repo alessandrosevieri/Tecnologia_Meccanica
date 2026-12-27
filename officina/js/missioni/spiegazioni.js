@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'reticolo-cristallino': {
+    vedi: 'Una cella di atomi che si gira con un dito, e una bilancia.', capire: 'Come sono disposti gli atomi nei metalli e perché questo decide densità e deformabilità.', serve: 'Spiega perché rame e alluminio si imbutiscono bene, e l’acciaio al freddo può spezzarsi.',
+    passi: [
+      ['Leggere i dati e osservare la cella.', 'Oltre ai vertici ci sono atomi sulle facce, oppure uno al centro.', 'Due metalli possono avere celle quasi uguali.'],
+      ['Contare atomi e calcolare la densità.', 'Ogni atomo di confine è diviso fra più celle.', 'Il lato va elevato al cubo: un piccolo errore pesa tre volte.', 1],
+      ['Pesare il campione.', 'La bilancia dice quanto pesano davvero quegli atomi.', 'Azzerare prima, con lo sportello chiuso.'],
+      ['Trovare il piano di scorrimento.', 'Sul piano più fitto gli atomi scivolano con meno forza.', 'Un piano rado incastra gli atomi.'],
+      ['Giudicare.', 'La massa trovata deve essere quella attesa, entro lo scarto.', 'La cella da sola non basta a riconoscere un metallo.']
+    ]
+  },
   'ferro-carbonio': {
     vedi: 'Il diagramma ferro-carbonio, un forno e un microscopio.', capire: 'Come cambiano i grani dell’acciaio con temperatura e carbonio.', serve: 'Spiega tutti i trattamenti termici, e permette di riconoscere una barra senza cartellino.',
     passi: [
