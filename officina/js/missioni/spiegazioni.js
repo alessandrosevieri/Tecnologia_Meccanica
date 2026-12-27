@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'foglio-lavorazione': {
+    vedi: 'Un albero durissimo, e una fresa che ci prova lo stesso.', capire: 'Perché le stesse operazioni, in un altro ordine, rovinano il pezzo.', serve: 'Chi scrive il ciclo decide costo e qualità prima di accendere la macchina.',
+    passi: [
+      ['Leggere trattamento, durezza e lotto.', 'La durezza dice quando non si può più usare un utensile.', 'Il lotto dice quale macchina conviene.'],
+      ['Calcolare tempi e pareggio.', 'La preparazione si divide per tutti i pezzi.', 'Con pochi pezzi il CNC può costare di più.', 1],
+      ['Mettere in ordine le operazioni.', 'Prima i riferimenti, poi togliere tanto, poi finire.', 'La rettifica viene dopo il trattamento, perché corregge le deformazioni.'],
+      ['Scegliere le prese.', 'Forza per sgrossare, appoggio per fresare, precisione per rettificare.', 'Una presa sbagliata si vede solo sul pezzo.'],
+      ['Provare un pezzo e controllare.', 'Il primo pezzo prova il ciclo, non solo la macchina.', 'Si controlla per ultimo.']
+    ]
+  },
   'ultrasuoni-eco': {
     vedi: 'Un blocco pieno, una sonda e uno schermo con tre eco.', capire: 'Come il ritardo di un’eco dice dove si trova un difetto.', serve: 'Si controllano così rotaie, ganci, saldature e assali.',
     passi: [

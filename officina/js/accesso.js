@@ -20,7 +20,8 @@ export const LEZIONI = [
   { id: 'preriscaldo-cricca', titolo: 'La cricca del giorno dopo', sotto: 'Calcola il preriscaldo, muovi la fiamma, salda e aspetta: la cricca arriva dopo.', temi: 'Saldabilità, carbonio equivalente, preriscaldo, idrogeno, fiamma, TIG', url: 'officina/preriscaldo-cricca.html' },
   { id: 'liquidi-magneto', titolo: 'La cricca invisibile', sotto: 'Pulisci, spruzza, aspetta e scopri una cricca che a occhio non si vede.', temi: 'Liquidi penetranti, magnetoscopia, accettabilità, intervallo di controllo', url: 'officina/liquidi-magneto.html' },
   { id: 'ultrasuoni-eco', titolo: 'L’eco nel pezzo', sotto: 'Fai scorrere la sonda, trova un vuoto nascosto e misuralo.', temi: 'Ultrasuoni, lunghezza d’onda, campo vicino, radiografia', url: 'officina/ultrasuoni-eco.html' },
-  { id: 'foro-alesato', titolo: 'Il foro H7', sotto: 'Fora scaricando i trucioli, alesa in un colpo solo e controlla con il tampone.', temi: 'Foratura, alesatura, sovrametallo, tolleranza H7, calibro passa/non passa', url: 'officina/foro-alesato.html' }
+  { id: 'foro-alesato', titolo: 'Il foro H7', sotto: 'Fora scaricando i trucioli, alesa in un colpo solo e controlla con il tampone.', temi: 'Foratura, alesatura, sovrametallo, tolleranza H7, calibro passa/non passa', url: 'officina/foro-alesato.html' },
+  { id: 'foglio-lavorazione', titolo: 'Il foglio di lavorazione', sotto: 'Metti in ordine le operazioni, prova il ciclo e guarda dove si ferma.', temi: 'Cicli di lavorazione, attrezzaggi, tempi, lotto di pareggio', url: 'officina/foglio-lavorazione.html' },
 ];
 const Q = new URLSearchParams(location.search), noto = id => LEZIONI.some(l => l.id === id);
 // La scelta del docente viaggia nel link: «a.b_20270120» = la lezione a subito, la b dal 20 gennaio 2027.
