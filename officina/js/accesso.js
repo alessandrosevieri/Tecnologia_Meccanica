@@ -17,6 +17,7 @@ export const LEZIONI = [
   { id: 'inserto-taylor', titolo: 'L’inserto a fine vita', sotto: 'Lavora un lotto, misura l’usura e gira l’inserto al momento giusto.', temi: 'Usura degli utensili, legge di Taylor, durata, massima produzione', url: 'officina/inserto-taylor.html' },
   { id: 'cava-fresata', titolo: 'La cava in quota', sotto: 'Trova lo spigolo, sgrossa, misura e allarga una cava fino alla quota.', temi: 'Fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9', url: 'officina/cava-fresata.html' },
   { id: 'saldatura-mag', titolo: 'Il cordone pieno di pori', sotto: 'Regola gas, filo e tensione, poi guida la torcia senza correre e senza fermarti.', temi: 'Saldatura MIG e MAG, gola, apporto termico, difetti', url: 'officina/saldatura-mag.html' },
+  { id: 'preriscaldo-cricca', titolo: 'La cricca del giorno dopo', sotto: 'Calcola il preriscaldo, muovi la fiamma, salda e aspetta: la cricca arriva dopo.', temi: 'Saldabilità, carbonio equivalente, preriscaldo, idrogeno, fiamma, TIG', url: 'officina/preriscaldo-cricca.html' },
   { id: 'foro-alesato', titolo: 'Il foro H7', sotto: 'Fora scaricando i trucioli, alesa in un colpo solo e controlla con il tampone.', temi: 'Foratura, alesatura, sovrametallo, tolleranza H7, calibro passa/non passa', url: 'officina/foro-alesato.html' }
 ];
 const Q = new URLSearchParams(location.search), noto = id => LEZIONI.some(l => l.id === id);

@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'preriscaldo-cricca': {
+    vedi: 'Un cannello, una piastra con i gessetti e un orologio che va avanti di due giorni.', capire: 'Perché alcuni acciai si crepano ore dopo la saldatura, e come si evita.', serve: 'Gru, telai e alberi riparati si sono rotti così, dopo un controllo andato bene.',
+    passi: [
+      ['Leggere composizione e spessore.', 'Carbonio e lega dicono quanto l’acciaio si tempra.', 'Più spessore, raffreddamento più rapido.'],
+      ['Calcolare carbonio equivalente e preriscaldo.', 'Il preriscaldo rallenta il raffreddamento.', 'I divisori delle due formule sono diversi.', 1],
+      ['Regolare la fiamma e scaldare.', 'Fiamma neutra, sempre in movimento.', 'Bombole legate, niente olio sull’ossigeno.'],
+      ['Saldare e raffreddare piano.', 'Apporto pulito e asciutto, poi coperta isolante.', 'L’acqua tempra: mai.'],
+      ['Aspettare e controllare.', 'L’idrogeno si muove piano: la cricca può arrivare dopo un giorno.', 'Un controllo immediato non vale.']
+    ]
+  },
   'saldatura-mag': {
     vedi: 'Un giunto a T, una torcia e un ago che dice se vai troppo svelto.', capire: 'Come nasce un cordone sano e da dove vengono pori e mancate fusioni.', serve: 'Telai, serbatoi e carpenterie tengono solo se il cordone è sano.',
     passi: [

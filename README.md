@@ -19,6 +19,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [L’inserto a fine vita](officina/inserto-taylor.html): usura sul fianco, legge di Taylor, cambio del tagliente
 - [La cava in quota](officina/cava-fresata.html): fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9
 - [Il cordone pieno di pori](officina/saldatura-mag.html): MIG/MAG, gola del cordone, velocità, apporto termico, difetti
+- [La cricca del giorno dopo](officina/preriscaldo-cricca.html): carbonio equivalente, preriscaldo, fiamma ossiacetilenica, TIG, cricca a freddo
 - [Il foro H7](officina/foro-alesato.html): foratura, alesatura, sovrametallo, scarico dei trucioli, calibro passa/non passa
 
 ## Come è fatta una missione
@@ -79,6 +80,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **L’inserto a fine vita.** La durata varia del 10 % circa da un tagliente all’altro. La curva di usura è un modello regolare. n e C sono valori tipici.
 
 **Il cordone pieno di pori.** Torcia già inclinata e centrata, cordone triangolare, parametri tipici per ogni gola. Un cordone dura pochi secondi.
+
+**La cricca del giorno dopo.** Composizioni tipiche, formula scolastica di Séférian, cricca certa quando manca una condizione. Il riscaldo dura pochi secondi.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 
