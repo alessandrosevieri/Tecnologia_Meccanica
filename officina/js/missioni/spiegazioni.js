@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'liquidi-magneto': {
+    vedi: 'Un pezzo che sembra sano, una bomboletta rossa e una bianca.', capire: 'Come si fa vedere una cricca larga pochi millesimi.', serve: 'Sterzi, ganci e alberi si controllano così prima che si rompano.',
+    passi: [
+      ['Leggere materiale e limiti.', 'La calamita decide se si può usare la magnetoscopia.', 'Le indicazioni lineari hanno il limite più severo.'],
+      ['Calcolare tempi, correnti e intervallo.', 'Si ricontrolla molto prima che la cricca diventi critica.', 'Con il freddo il liquido entra più piano.', 1],
+      ['Pulire.', 'Lo sporco chiude le cricche e le nasconde.', 'Tutta la superficie, non solo dove sembra servire.'],
+      ['Far apparire il difetto.', 'Il liquido esce sulla polvere bianca. La polvere magnetica si raccoglie sulla cricca.', 'Con il magnetismo servono due direzioni.'],
+      ['Leggere e giudicare.', 'Lineare o tonda, poi la lunghezza.', 'Se la procedura è sbagliata, «nessun difetto» non vuol dire niente.']
+    ]
+  },
   'preriscaldo-cricca': {
     vedi: 'Un cannello, una piastra con i gessetti e un orologio che va avanti di due giorni.', capire: 'Perché alcuni acciai si crepano ore dopo la saldatura, e come si evita.', serve: 'Gru, telai e alberi riparati si sono rotti così, dopo un controllo andato bene.',
     passi: [
