@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'laminazione-passate': {
+    vedi: 'Due cilindri che schiacciano una lamiera, o un filo tirato in una filiera.', capire: 'Come si deforma un metallo a freddo e perché ogni tanto va ricotto.', serve: 'Lamiere, nastri, fili e profilati nascono così.',
+    passi: [
+      ['Leggere misure e lega.', 'Ogni lega sopporta una certa riduzione prima di creparsi.', 'La tolleranza finale è di pochi centesimi.'],
+      ['Calcolare riduzione, limiti e passate.', 'La macchina limita la singola passata, il metallo limita il totale.', 'Nel filo conta l’area, quindi il quadrato del diametro.', 1],
+      ['Passare e misurare.', 'Il metallo esce un po’ più grosso della luce, perché la gabbia cede.', 'Maniche strette, mani lontane dall’imbocco.'],
+      ['Ricuocere.', 'Il calore fa nascere grani nuovi e ridà duttilità.', 'Troppo tardi, le cricche restano.'],
+      ['Finire e controllare.', 'Misura, bordi e durezza dipendono dalle ultime passate.', 'Troppo sottile non si recupera.']
+    ]
+  },
   'getto-materozza': {
     vedi: 'Uno stampo di sabbia tagliato a metà e una siviera di metallo liquido.', capire: 'Perché un getto può avere un buco dentro e come si evita.', serve: 'Blocchi motore, pompe e valvole nascono così: un vuoto nascosto li fa rompere.',
     passi: [

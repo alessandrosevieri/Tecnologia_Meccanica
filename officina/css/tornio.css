@@ -36,3 +36,5 @@ body:has(.doppio) .viste{display:none}.doppio{position:relative;display:flex;jus
 /* Fonderia */
 .doppio.uno .get{width:100%;height:100%}.get.muovi{touch-action:none;cursor:ns-resize}.get .fr{fill:none;stroke:#f29a2e;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.nodo.posto circle{fill:#1d2022;stroke:#f29a2e;stroke-width:1.6}.nodo.posto path{stroke:#f29a2e;stroke-width:1.8}.nodo.posto.si circle{fill:#f29a2e}.nodo.posto.si path{stroke:#1d2022}.nodo.posto:focus-visible circle{stroke:#74dcc6}.nodo.posto.lampeggia circle{stroke-width:2.8}
 .doppio .get{background:none!important;border:0!important;box-shadow:none!important}
+/* Laminazione */
+.doppio.uno .lami{width:100%;height:100%}.lami{background:none!important;border:0!important}.lami text{font:600 8px system-ui,sans-serif;fill:#c9d1d4}.lami.muovi{touch-action:none;cursor:ew-resize}.lami .fr{fill:none;stroke:#f29a2e;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}

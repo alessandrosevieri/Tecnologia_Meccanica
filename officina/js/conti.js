@@ -16,7 +16,7 @@ export function controlla(p, testo, unita, libero) {
 const senzaNome = (k, t) => { const x = t.startsWith(k + ' è ') ? t.slice(k.length + 3) : t.replace(/^È /, ''); return x[0].toLowerCase() + x.slice(1).replace(/\.$/, ''); };
 export const legenda = p => [[p.formule[0].t.split(' = ')[0], p.nome[0].toLowerCase() + p.nome.slice(1) + ': da trovare', 1], ...[...p.slot.map(s => [s[0], s[2]]), ...(p.leg || []), ...(p.formule.some(f => f.t.includes('π')) ? [['π', '3,14 circa']] : [])].sort((a, b) => a[0].localeCompare(b[0], 'it')).map(([k, t]) => [k, senzaNome(k, t)])];
 // Le lettere usate in tutte le formule di un conto
-export const lettere = p => [...new Set(p.formule.flatMap(f => f.t.split(' = ')[1].replace(/, per (eccesso|difetto)/g, '').replace(/(cos|sin|log) /g, '').split(/[\s()/·+−√²³^]+/).filter(x => x && !/^[\d.,]+$/.test(x))))];
+export const lettere = p => [...new Set(p.formule.flatMap(f => f.t.split(' = ')[1].replace(/, per (eccesso|difetto)/g, '').replace(/(cos|sin|log) ?/g, '').split(/[\s()/·+−√²³^]+/).filter(x => x && !/^[\d.,]+$/.test(x))))];
 // Due conti con la stessa lettera si distinguono con il nome della lavorazione: «n cava», «n gradino»
 export const sigla = (L, p) => { if (L.filter(q => q.sim === p.sim).length < 2) return p.sim; const m = p.nome.match(/(cava|gradino)( \d+)?/i); return m ? `${p.sim} ${m[0].toLowerCase()}` : p.sim; };
 export const cerca = (p, k) => { const s = p.slot.find(x => x[0] === k) || p.slot[0]; return `${s[0]}, cioè ${senzaNome(s[0], s[2])}`; };
