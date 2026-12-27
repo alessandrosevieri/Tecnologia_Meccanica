@@ -40,3 +40,7 @@ body:has(.doppio) .viste{display:none}.doppio{position:relative;display:flex;jus
 .doppio.uno .lami{width:100%;height:100%}.lami{background:none!important;border:0!important}.lami text{font:600 8px system-ui,sans-serif;fill:#c9d1d4}.lami.muovi{touch-action:none;cursor:ew-resize}.lami .fr{fill:none;stroke:#f29a2e;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 /* Stampaggio */
 .doppio.uno .stam{width:100%;height:100%}.stam{background:none!important;border:0!important}.stam.muovi{touch-action:none;cursor:ns-resize}.stam .fr{fill:none;stroke:#f29a2e;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+/* Disegni grandi delle missioni da banco */
+.ban{background:none!important;border:0!important;box-shadow:none!important}.doppio.uno .ban{width:100%;height:100%}.ban text{font:600 8px system-ui,sans-serif;fill:#c9d1d4}.ban .v{font:700 9px var(--mono);fill:#74dcc6}.ban.muovi{touch-action:none;cursor:grab}.ban .fr{fill:none;stroke:#f29a2e;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.ban .man{fill:#f29a2e;cursor:grab}.ban .nodo{cursor:pointer;outline:none}.ban .nodo .q{stroke:#f29a2e;stroke-width:1.4}.ban .nodo:focus-visible .q{stroke:#74dcc6;stroke-width:2.4}.ban .nodo.lampeggia .q{stroke-width:2.8}
+.passo button[data-sposta]{font-size:14px;letter-spacing:-.5px;padding:0}
+.doppio:not(.uno) .ban{width:50%;max-width:50%;height:100%}

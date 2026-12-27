@@ -1,0 +1,8 @@
+// Zona di lavoro di un tornio, semplificata: mandrino, barra, inserto sulla torretta. Per le viste d'insieme.
+import { THREE, mat, scatola, cilindro } from './utili.js';
+import { BANCO } from './stanza.js';
+export class Tornitura {
+  constructor(s) { const g = this.g = new THREE.Group(); g.position.y = BANCO; s.add(g); scatola(g, mat.telaio, 1.5, .1, .62, 0, .05, 0, .02); scatola(g, mat.telaio, .38, .66, .56, -.56, .43, 0, .03); this.m = new THREE.Group(); this.m.position.set(-.33, .47, 0); g.add(this.m); cilindro(this.m, mat.acciaio, .2, .1, 0, 0, 0, 'x', .2, 48); for (let k = 0; k < 3; k++) { const a = k * Math.PI * 2 / 3, q = scatola(this.m, mat.scuro, .07, .1, .06, .07, Math.cos(a) * .115, Math.sin(a) * .115, .006); q.rotation.x = a; } this.b = cilindro(this.m, mat.zinco, .07, .62, .38, 0, 0, 'x', .07, 48); for (const z of [-.16, .16]) scatola(g, mat.acciaio, 1.1, .05, .06, .2, .125, z, .008); scatola(g, mat.telaio, .26, .1, .44, .25, .2, .04, .012); scatola(g, mat.scuro, .16, .17, .18, .25, .335, .24, .012); scatola(g, mat.acciaio, .045, .045, .2, .25, .455, .22, .004); const i = scatola(g, mat.giallo, .035, .014, .035, .25, .474, .1, .003); i.rotation.y = .78; }
+  stato({ D = 50, a = 0 }) { const k = Math.max(.5, D / 60); this.b.scale.set(k, 1, k); this.m.rotation.x = a; this.b.parent.position.z = 0; }
+}
+export const VISTE_TORNIO = (BANCO, piccolo) => ({ insieme: () => ({ da: [.8, BANCO + 1.1, 2], a: [-.05, BANCO + .4, 0], largo: piccolo ? 1.45 : 1.65, alto: 1.05 }), vicino: () => ({ da: [.5, BANCO + .85, 1.05], a: [.12, BANCO + .45, .05], largo: .75, alto: .5 }), fronte: () => ({ da: [0, BANCO + .55, 2.1], a: [-.05, BANCO + .42, 0], largo: 1.55, alto: .95 }) });

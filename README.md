@@ -14,8 +14,11 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [La lamiera che si crepa](officina/laminazione-passate.html): riduzioni, passate, forza di laminazione, incrudimento e ricottura; l’estrusione è descritta nelle schede
 - [Lo stampo non pieno](officina/stampaggio-maglio.html): spezzone, temperatura, energia del colpo, difetti di stampaggio
 - [Il comparatore bugiardo](officina/perno-comparatore.html): blocchetti, comparatore, tolleranze ISO, cilindricità, temperatura
+- [Il truciolo che parla](officina/truciolo-parametri.html): forma del truciolo, forza e potenza di taglio, rugosità teorica
 - [L’albero dal disegno](officina/albero-tornito.html): tornitura, parametri di taglio, freccia, contropunta, tolleranza h9
+- [L’inserto a fine vita](officina/inserto-taylor.html): usura sul fianco, legge di Taylor, cambio del tagliente
 - [La cava in quota](officina/cava-fresata.html): fresatura, origine pezzo, avanzamento per dente, potenza, concordanza, tolleranza H9
+- [Il cordone pieno di pori](officina/saldatura-mag.html): MIG/MAG, gola del cordone, velocità, apporto termico, difetti
 - [Il foro H7](officina/foro-alesato.html): foratura, alesatura, sovrametallo, scarico dei trucioli, calibro passa/non passa
 
 ## Come è fatta una missione
@@ -70,6 +73,12 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **La lamiera che si crepa.** Una resistenza media sola per ogni lega, allargamento trascurato. Limiti, attrito e rigidezza sono valori tipici. L’estrusione è solo descritta.
 
 **Lo stampo non pieno.** La forma è uguale per tutti i pezzi. Deformazione media, bava ammessa, temperature e resistenze a caldo sono valori tipici.
+
+**Il truciolo che parla.** Forza specifica costante, rugosità teorica, finestra dell’inserto rettangolare. Valori tipici.
+
+**L’inserto a fine vita.** La durata varia del 10 % circa da un tagliente all’altro. La curva di usura è un modello regolare. n e C sono valori tipici.
+
+**Il cordone pieno di pori.** Torcia già inclinata e centrata, cordone triangolare, parametri tipici per ogni gola. Un cordone dura pochi secondi.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

@@ -5,6 +5,36 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'saldatura-mag': {
+    vedi: 'Un giunto a T, una torcia e un ago che dice se vai troppo svelto.', capire: 'Come nasce un cordone sano e da dove vengono pori e mancate fusioni.', serve: 'Telai, serbatoi e carpenterie tengono solo se il cordone è sano.',
+    passi: [
+      ['Leggere gola, metallo e processo.', 'Il progetto dice quanto metallo serve.', 'Alluminio: gas inerte. Acciaio: gas attivo.'],
+      ['Calcolare sezione, velocità e calore.', 'Il filo che entra è uguale al cordone che esce.', 'Più svelto vuol dire più sottile e più freddo.', 1],
+      ['Regolare in sicurezza.', 'Gas, filo, tensione e distanza prima di accendere l’arco.', 'Maschera, guanti, fumi aspirati, niente di infiammabile.'],
+      ['Saldare a velocità costante.', 'Se ti fermi il calore buca la lamiera.', 'Se corri i bordi non si fondono.'],
+      ['Controllare.', 'Superficie, gola e fusione.', 'Dentro si guarda con altri controlli.']
+    ]
+  },
+  'inserto-taylor': {
+    vedi: 'Un inserto al microscopio e un lotto di pezzi da finire.', capire: 'Come si consuma un tagliente e quando conviene cambiarlo.', serve: 'Cambiare presto costa inserti, tardi costa pezzi.',
+    passi: [
+      ['Leggere le due prove.', 'Stessa usura finale, velocità diverse.', 'Un po’ più di velocità toglie molta durata.'],
+      ['Ricavare Taylor e la velocità.', 'Dalle due prove si ottengono n e C.', 'n è un esponente, non un fattore.', 1],
+      ['Lavorare i pezzi.', 'L’usura cresce prima piano e poi di colpo.', 'Ogni tagliente dura un po’ diverso.'],
+      ['Misurare e decidere.', 'Si misura la striscia lucida e ci si chiede se regge un altro pezzo.', 'Il limite è 0,3 mm.'],
+      ['Controllare il lotto.', 'Prima gli scarti, poi il numero di taglienti.', 'Qualità e costo si decidono insieme.']
+    ]
+  },
+  'truciolo-parametri': {
+    vedi: 'Un inserto che taglia, il truciolo che esce e una mappa con la zona buona.', capire: 'Perché il truciolo si spezza oppure no, e quanto sforza la macchina.', serve: 'Un truciolo a nastro ferisce, riga il pezzo e ferma la macchina.',
+    passi: [
+      ['Leggere rugosità, profondità e potenza.', 'Ogni richiesta limita un parametro diverso.', 'La potenza è quella del motore, non quella del taglio.'],
+      ['Calcolare giri, avanzamento, forza e potenza.', 'La rugosità fissa l’avanzamento massimo.', 'Ra cresce con il quadrato dell’avanzamento.', 1],
+      ['Preparare in sicurezza.', 'Chiave tolta, occhiali, riparo chiuso.', 'Il nastro non si tocca mai con le mani.'],
+      ['Fare un taglio di prova.', 'Il truciolo dice subito se i parametri vanno bene.', 'Nastro: serve più avanzamento. Blu scuro: troppa velocità.'],
+      ['Fare la passata e controllare.', 'Superficie, truciolo e potenza devono andare bene insieme.', 'Troppo ruvido si ripassa, strappato no.']
+    ]
+  },
   'stampaggio-maglio': {
     vedi: 'Due stampi tagliati a metà, un maglio e un pezzo rovente.', capire: 'Come il metallo caldo riempie uno stampo e perché a volte resta un vuoto.', serve: 'Bielle, ganci, chiavi e mozzi si fanno così: sono più tenaci di un pezzo fuso.',
     passi: [

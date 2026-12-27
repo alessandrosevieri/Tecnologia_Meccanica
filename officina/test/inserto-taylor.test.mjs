@@ -1,0 +1,8 @@
+import * as F from '../js/fisica/inserto-taylor.js'; import { DATI as D } from '../js/missioni/inserto-taylor-dati.js'; import { prova, vic } from './comuni.mjs';
+const { v, conti, fine } = prova(), st = { mat: {}, z: {}, tag: {}, zd: {}, tagd: {}, Vc: [999, 0] }; v('usura al limite', vic(F.usura(1), .3)); v('usura cresce', [.2, .4, .6, .8, 1, 1.2].every((u, k, L) => !k || F.usura(u) > F.usura(L[k - 1]))); v('poi di colpo', F.usura(1.2) - F.usura(1) > F.usura(.6) - F.usura(.4)); v('si rompe', F.usura(1.3) > D.VBrotto, F.usura(1.3));
+for (const due of [false, true]) for (let n = 1; n <= 3000; n++) {
+  const i = F.incarico(n, 'guidato', due), q = F.conti(i), t = `${n}${due ? ' due' : ''} ${i.mat}`, j = F.incarico(n, 'libero', !due), B = F.lotto(i), K = (o, k) => { o[k] = (o[k] || 0) + 1; }, E = l => F.esito(i, l) + ' ' + F.causa(i, l); K(st.mat, i.mat); K(due ? st.zd : st.z, q.z); K(due ? st.tagd : st.tag, B.tag + 1); st.Vc = [Math.min(st.Vc[0], q.Vc), Math.max(st.Vc[1], q.Vc)];
+  v(t + ' stesso pezzo', j.d === i.d && j.L === i.L && j.V1 === i.V1); v(t + ' Taylor passa per le due prove', vic(F.durata(i, i.V1), i.T1) && vic(F.durata(i, i.V2), i.T2)); v(t + ' n sensato', q.n > .17 && q.n < .32, q.n); v(t + ' lotto buono', E(B) === 'buono ', E(B) + JSON.stringify(B) + i.Nt); v(t + ' pezzi per tagliente', q.z >= 2 && q.z <= 9, q.z);
+  v(t + ' mai cambiare', E(F.lotto(i, { mai: 1 })).startsWith('scarto'), E(F.lotto(i, { mai: 1 }))); v(t + ' cambiare a ogni pezzo', E(F.lotto(i, { sempre: 1 })).startsWith('riprendere'), E(F.lotto(i, { sempre: 1 }))); v(t + ' massima produzione', !due || vic(q.T, (1 / q.n - 1) * i.tu)); conti(t, F.passi(i), F.gettoni(i));
+}
+fine(st);
