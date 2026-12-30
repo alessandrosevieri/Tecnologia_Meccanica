@@ -26,7 +26,7 @@ export const SCHEDE = [
   { t: 'Carta X̄–R', d: 'In alto la media di ogni campione, in basso il campo R, cioè il più grande meno il più piccolo. X̿ è la media delle medie, R̄ il campo medio.', f: 'LCS = X̿ + A2 · R̄   LCI = X̿ − A2 · R̄   LR = D4 · R̄' },
   { t: 'Limiti e tolleranza', d: 'I limiti di controllo riguardano le medie e dicono se il processo è cambiato. La tolleranza riguarda i singoli pezzi e dice se sono buoni. Non vanno mai mescolati sulla stessa carta.', f: '' },
   { t: 'Leggere la forma', d: 'Media che sale piano: usura. Media che salta: inserto rotto, materiale o attrezzo cambiato. Campo che cresce: presa, cuscinetti, vibrazioni.', f: '' },
-  { t: 'Capacità', d: 'Dice quanto margine c’è fra il processo e la tolleranza. Sotto 1 si fanno scarti; spesso il cliente chiede almeno 1,33.', f: 'σ = R̄ / d2   Cpk = T / (3 · σ)' },
+  { t: 'Capacità', d: 'Dice quanto margine c’è fra il processo e la tolleranza. Sotto 1 si fanno scarti; spesso il cliente chiede almeno 1,33. m è la distanza fra la media e il limite di tolleranza più vicino.', f: 'σ = R̄ / d2   Cpk = m / (3 · σ)' },
   { t: 'Altri segnali', d: 'Anche dentro i limiti: 7 punti di fila dalla stessa parte, oppure 7 che salgono o scendono sempre. Qui basta il punto fuori.', f: '' },
   { t: 'ISO 9001', d: 'Chiede di pianificare, misurare, trattare le non conformità e migliorare. La carta è una prova scritta: data, valore, causa, azione. Chi scrive firma.', f: 'pianifica → fai → controlla → agisci' },
   { t: 'Le norme', d: 'UNI ISO 7870: carte di controllo. UNI EN ISO 9001: sistemi di gestione per la qualità. Controlla l’edizione in vigore.', f: '' },
