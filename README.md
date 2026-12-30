@@ -30,6 +30,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Strato su strato](officina/strato-additiva.html): deposizione di filamento, resistenza fra gli strati, supporti, orientamento, tempo di stampa
 - [La linea che aspetta](officina/linea-lean.html): ritmo del cliente, bilanciamento, collo di bottiglia, legge di Little, sprechi
 - [Il mandrino che avvisa](officina/mandrino-vibrazioni.html): manutenzione predittiva, spettro di vibrazione, frequenze dei cuscinetti, durata L10, blocco delle energie
+- [La carta che avverte](officina/carta-spc.html): controllo statistico di processo, carte delle medie e dei campi, capacità Cpk, ISO 9001
 
 ## Come è fatta una missione
 1. **Prova iniziale:** la mano è subito sulla macchina, per scoprire un errore vero.
@@ -109,6 +110,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **La linea che aspetta.** Tempi sempre uguali, nessun guasto, un operatore per stazione.
 
 **Il mandrino che avvisa.** Un guasto alla volta, crescita in linea retta, limiti di vibrazione di esempio.
+
+**La carta che avverte.** Una causa per volta, misure senza errore di strumento, limiti da 20 campioni di un processo sano.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

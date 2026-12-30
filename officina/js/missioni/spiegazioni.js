@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'carta-spc': {
+    vedi: 'Una fila di punti tranquilli, e uno che scappa.', capire: 'Perché la carta avverte prima che nascano gli scarti.', serve: 'Nelle aziende certificate ogni lotto importante viaggia con la sua carta.',
+    passi: [
+      ['Leggere media, campo e numero di pezzi.', 'I limiti nascono dal processo, non dal disegno.', 'Tolleranza e limiti di controllo sono due cose diverse.'],
+      ['Calcolare limiti e capacità.', 'A2 serve per le medie, D4 per i campi, d2 per la dispersione.', 'Le costanti cambiano se misuri 3 pezzi invece di 5.', 1],
+      ['Tracciare le righe.', 'Troppo larghe avvertono tardi, troppo strette danno falsi allarmi.', 'Si usano almeno tre decimali.'],
+      ['Seguire le ore e fermarsi al segnale.', 'Dentro le righe si lascia lavorare la macchina.', 'Correggere quando non serve aumenta la dispersione.'],
+      ['Trovare la causa e correggere.', 'Sale piano, salta o balla: tre forme, tre cause.', 'Si scrive che cosa si è fatto: lo chiede anche la ISO 9001.']
+    ]
+  },
   'mandrino-vibrazioni': {
     vedi: 'Uno schermo con tre picchi, e uno solo che cresce.', capire: 'Come la frequenza di un colpo dice quale parte si rovina.', serve: 'Una macchina ferma all’improvviso costa molto più di un cuscinetto.',
     passi: [
