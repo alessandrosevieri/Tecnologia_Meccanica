@@ -28,6 +28,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Dal modello al percorso](officina/cam-percorso.html): CAD parametrico, gradi di libertà, CAM, cresta residua, tempo di finitura
 - [Il taglio senza lama](officina/taglio-senza-lama.html): laser, plasma, getto d’acqua, elettroerosione a filo, compensazione del solco, costo del taglio
 - [Strato su strato](officina/strato-additiva.html): deposizione di filamento, resistenza fra gli strati, supporti, orientamento, tempo di stampa
+- [La linea che aspetta](officina/linea-lean.html): ritmo del cliente, bilanciamento, collo di bottiglia, legge di Little, sprechi
 
 ## Come è fatta una missione
 1. **Prova iniziale:** la mano è subito sulla macchina, per scoprire un errore vero.
@@ -103,6 +104,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **Il taglio senza lama.** Resa costante per materiale, niente conicità del bordo, costi orari tipici.
 
 **Strato su strato.** Legge di resistenza con cos², tempo uguale per ogni strato, riempimento pieno, resistenze tipiche.
+
+**La linea che aspetta.** Tempi sempre uguali, nessun guasto, un operatore per stazione.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

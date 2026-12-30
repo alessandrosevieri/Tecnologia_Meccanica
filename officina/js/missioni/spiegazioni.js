@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'linea-lean': {
+    vedi: 'Quattro stazioni che lavorano e una fila che cresce.', capire: 'Perché accelerare la stazione sbagliata non serve a niente.', serve: 'Ogni reparto, anche piccolo, ha una stazione che decide per tutte.',
+    passi: [
+      ['Leggere pezzi, turno e tempi.', 'Il ritmo lo decide il cliente, non la macchina.', 'Il tempo del turno è già senza pause.'],
+      ['Calcolare ritmo e stazioni.', 'La somma dei lavori divisa per il ritmo dà il minimo di stazioni.', 'Si arrotonda sempre per eccesso.', 1],
+      ['Distribuire i lavori.', 'Nessuna colonna deve superare la riga del ritmo.', 'Un lavoro non può venire prima di quello che gli serve.'],
+      ['Limitare i pezzi in linea.', 'Più pezzi dentro, più tempo per attraversarla.', 'Meno pezzi che stazioni: qualcuno aspetta.'],
+      ['Provare un turno e controllare.', 'Pezzi, tempo e stazioni devono tornare insieme.', 'Una stazione in più nasconde il problema e costa.']
+    ]
+  },
   'strato-additiva': {
     vedi: 'Un tirante stampato in piedi che si apre fra due strati.', capire: 'Perché la direzione di stampa vale quanto il materiale.', serve: 'Prototipi, attrezzature e pezzi metallici complessi si fanno così.',
     passi: [
