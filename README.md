@@ -24,6 +24,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [L’eco nel pezzo](officina/ultrasuoni-eco.html): ultrasuoni, lunghezza d’onda, campo vicino, metodo −6 dB, radiografia
 - [Il foro H7](officina/foro-alesato.html): foratura, alesatura, sovrametallo, scarico dei trucioli, calibro passa/non passa
 - [Il foglio di lavorazione](officina/foglio-lavorazione.html): cicli di lavorazione, attrezzaggi, tempi e costi, lotto di pareggio
+- [Il ciclo che urta la staffa](officina/cnc-staffa.html): CNC, linguaggio ISO, G81 e G83, G98 e G99, prova a vuoto
 
 ## Come è fatta una missione
 1. **Prova iniziale:** la mano è subito sulla macchina, per scoprire un errore vero.
@@ -91,6 +92,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **L’eco nel pezzo.** Un solo difetto piatto, fascio di larghezza costante, limite sulla sola lunghezza. Velocità del suono tipiche.
 
 **Il foglio di lavorazione.** Ciclo più comune per questi alberi, stesso costo orario per le due macchine, tempi tipici.
+
+**Il ciclo che urta la staffa.** Si vede solo il piano XZ, linguaggio di tipo Fanuc, una sola punta con centrino già fatto.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

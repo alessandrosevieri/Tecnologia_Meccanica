@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'cnc-staffa': {
+    vedi: 'Una punta che fora bene e poi va dritta contro una staffa.', capire: 'Perché la macchina ubbidisce al programma e non vede gli ostacoli.', serve: 'Un urto su un centro di lavoro costa migliaia di euro: si evita prima di premere avvio.',
+    passi: [
+      ['Leggere spessore, diametro e staffe.', 'Le staffe decidono i piani di sicurezza.', 'Conta anche in quale spazio stanno.'],
+      ['Calcolare S, F e Z.', 'Il cono della punta deve uscire dal pezzo.', 'Oltre 4 diametri di profondità serve G83.', 1],
+      ['Scrivere i ritorni.', 'G98 torna in alto, G99 torna vicino al pezzo.', 'Il ritorno alto si scrive nel foro prima della staffa.'],
+      ['Provare a vuoto.', 'La manovella fa scorrere il programma quanto vuoi piano.', 'Un urto a vuoto non rompe niente.'],
+      ['Forare e controllare.', 'Fori passanti, nessun segno.', 'Su un lotto grande contano anche i secondi in aria.']
+    ]
+  },
   'foglio-lavorazione': {
     vedi: 'Un albero durissimo, e una fresa che ci prova lo stesso.', capire: 'Perché le stesse operazioni, in un altro ordine, rovinano il pezzo.', serve: 'Chi scrive il ciclo decide costo e qualità prima di accendere la macchina.',
     passi: [
