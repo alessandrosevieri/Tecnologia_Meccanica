@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'cam-percorso': {
+    vedi: 'Uno schizzo che sembra finito e si deforma appena lo tocchi.', capire: 'Perché le quote dicono al modello che cosa deve restare fermo.', serve: 'Stampi e pezzi complessi nascono così: modello, percorso, macchina.',
+    passi: [
+      ['Leggere riferimenti, raccordo e cresta.', 'Si quota dalle facce su cui il pezzo appoggia.', 'A e B possono essere a destra o in alto.'],
+      ['Calcolare passo, giri, tempo.', 'La cresta dipende dal passo e dal raggio della fresa.', 'La formula dà il passo intero, non la metà.', 1],
+      ['Fermare lo schizzo.', 'Quattro gradi di libertà, quattro quote.', 'Una quota dalla faccia sbagliata si scopre solo con un altro grezzo.'],
+      ['Scegliere fresa e passo.', 'La fresa copia solo raccordi grandi almeno quanto lei.', 'Passo più piccolo del necessario vuol dire ore perse.'],
+      ['Lavorare e misurare.', 'Posizione, raccordi, creste, tempo.', 'La simulazione non vede morsa e portautensile.']
+    ]
+  },
   'cnc-staffa': {
     vedi: 'Una punta che fora bene e poi va dritta contro una staffa.', capire: 'Perché la macchina ubbidisce al programma e non vede gli ostacoli.', serve: 'Un urto su un centro di lavoro costa migliaia di euro: si evita prima di premere avvio.',
     passi: [

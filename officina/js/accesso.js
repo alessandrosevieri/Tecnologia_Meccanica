@@ -22,7 +22,8 @@ export const LEZIONI = [
   { id: 'ultrasuoni-eco', titolo: 'L’eco nel pezzo', sotto: 'Fai scorrere la sonda, trova un vuoto nascosto e misuralo.', temi: 'Ultrasuoni, lunghezza d’onda, campo vicino, radiografia', url: 'officina/ultrasuoni-eco.html' },
   { id: 'foro-alesato', titolo: 'Il foro H7', sotto: 'Fora scaricando i trucioli, alesa in un colpo solo e controlla con il tampone.', temi: 'Foratura, alesatura, sovrametallo, tolleranza H7, calibro passa/non passa', url: 'officina/foro-alesato.html' },
   { id: 'foglio-lavorazione', titolo: 'Il foglio di lavorazione', sotto: 'Metti in ordine le operazioni, prova il ciclo e guarda dove si ferma.', temi: 'Cicli di lavorazione, attrezzaggi, tempi, lotto di pareggio', url: 'officina/foglio-lavorazione.html' },
-  { id: 'cnc-staffa', titolo: 'Il ciclo che urta la staffa', sotto: 'Scrivi il ciclo di foratura, provalo a vuoto con la manovella e poi fora.', temi: 'CNC, cicli fissi, piani di ritorno, prova a vuoto', url: 'officina/cnc-staffa.html' }
+  { id: 'cnc-staffa', titolo: 'Il ciclo che urta la staffa', sotto: 'Scrivi il ciclo di foratura, provalo a vuoto con la manovella e poi fora.', temi: 'CNC, cicli fissi, piani di ritorno, prova a vuoto', url: 'officina/cnc-staffa.html' },
+  { id: 'cam-percorso', titolo: 'Dal modello al percorso', sotto: 'Ferma uno schizzo con le quote giuste, poi scegli fresa e passo di finitura.', temi: 'CAD parametrico, vincoli, CAM, cresta residua', url: 'officina/cam-percorso.html' }
 ];
 const Q = new URLSearchParams(location.search), noto = id => LEZIONI.some(l => l.id === id);
 // La scelta del docente viaggia nel link: «a.b_20270120» = la lezione a subito, la b dal 20 gennaio 2027.
