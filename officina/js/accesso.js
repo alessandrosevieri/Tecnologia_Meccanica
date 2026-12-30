@@ -24,7 +24,8 @@ export const LEZIONI = [
   { id: 'foglio-lavorazione', titolo: 'Il foglio di lavorazione', sotto: 'Metti in ordine le operazioni, prova il ciclo e guarda dove si ferma.', temi: 'Cicli di lavorazione, attrezzaggi, tempi, lotto di pareggio', url: 'officina/foglio-lavorazione.html' },
   { id: 'cnc-staffa', titolo: 'Il ciclo che urta la staffa', sotto: 'Scrivi il ciclo di foratura, provalo a vuoto con la manovella e poi fora.', temi: 'CNC, cicli fissi, piani di ritorno, prova a vuoto', url: 'officina/cnc-staffa.html' },
   { id: 'cam-percorso', titolo: 'Dal modello al percorso', sotto: 'Ferma uno schizzo con le quote giuste, poi scegli fresa e passo di finitura.', temi: 'CAD parametrico, vincoli, CAM, cresta residua', url: 'officina/cam-percorso.html' },
-  { id: 'taglio-senza-lama', titolo: 'Il taglio senza lama', sotto: 'Scegli fra laser, plasma, acqua e scintille, trova la velocità e compensa il solco.', temi: 'Laser, plasma, getto d’acqua, elettroerosione', url: 'officina/taglio-senza-lama.html' }
+  { id: 'taglio-senza-lama', titolo: 'Il taglio senza lama', sotto: 'Scegli fra laser, plasma, acqua e scintille, trova la velocità e compensa il solco.', temi: 'Laser, plasma, getto d’acqua, elettroerosione', url: 'officina/taglio-senza-lama.html' },
+  { id: 'strato-additiva', titolo: 'Strato su strato', sotto: 'Inclina un pezzo sul piano di stampa, stampalo e tiralo finché regge.', temi: 'Produzione additiva, anisotropia, supporti', url: 'officina/strato-additiva.html' }
 ];
 const Q = new URLSearchParams(location.search), noto = id => LEZIONI.some(l => l.id === id);
 // La scelta del docente viaggia nel link: «a.b_20270120» = la lezione a subito, la b dal 20 gennaio 2027.

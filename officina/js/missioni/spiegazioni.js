@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'strato-additiva': {
+    vedi: 'Un tirante stampato in piedi che si apre fra due strati.', capire: 'Perché la direzione di stampa vale quanto il materiale.', serve: 'Prototipi, attrezzature e pezzi metallici complessi si fanno così.',
+    passi: [
+      ['Leggere carico, gambo e strato.', 'Il carico tira lungo l’asse del pezzo.', 'La parte debole è il gambo.'],
+      ['Calcolare tensione e inclinazione massima.', 'Più in piedi, più lavora l’incollaggio fra gli strati.', 'La tensione va presa con il coefficiente di sicurezza.', 1],
+      ['Scegliere posizione e supporti.', 'Da 45 gradi in su il pezzo si regge da solo.', 'I supporti costano materiale e rovinano una faccia.'],
+      ['Scegliere ugello e strato.', 'Il calore salda uno strato all’altro.', 'Strato più sottile del richiesto: solo ore in più.'],
+      ['Stampare e provare.', 'Si tira fino al carico moltiplicato per il coefficiente.', 'Se si rompe, guarda se la rottura segue uno strato.']
+    ]
+  },
   'taglio-senza-lama': {
     vedi: 'Un raggio che taglia l’acciaio, finché non corre troppo.', capire: 'Come le righe sul bordo raccontano la velocità.', serve: 'Quasi tutta la carpenteria moderna comincia da una lamiera tagliata così.',
     passi: [

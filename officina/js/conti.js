@@ -1,5 +1,5 @@
 // Controllo dei calcoli: dice se l'errore è di impostazione, di unità o di conto. Non dà mai il risultato.
-export const FATT = { g: 1, kg: 1000, mm: 1, cm: 10, m: 1000, 'µm': .001, passate: 1, discese: 1, colpi: 1, pezzi: 1, punti: 1, bordi: 1, nm: 1, 'g/cm³': 1, '': 1, N: 1, kN: 1000, 'N/mm²': 1, MPa: 1, kW: 1, W: .001, s: 1, h: 1, min: 60, 'giri/min': 1, 'm/min': 1, 'mm/giro': 1, 'mm/min': 1, '°': 1, '%': 1, 'mm²': 1, 'mm²/min': 1, '€/h': 1, 'cm²': 100, 'mm³': 1, 'cm³': 1000, '°C': 1, 'dm²': 10000, ml: 1, J: 1, 'kJ/mm': 1, 'l/min': 1, 'l/h': 1, A: 1, 'mm/µs': 1, 'µs': 1, dB: 1, '€': 1, MHz: 1, 'J/cm²': 1, HBW: 1, HV: 1, HRC: 1 };
+export const FATT = { g: 1, kg: 1000, mm: 1, cm: 10, m: 1000, 'µm': .001, passate: 1, strati: 1, discese: 1, colpi: 1, pezzi: 1, punti: 1, bordi: 1, nm: 1, 'g/cm³': 1, '': 1, N: 1, kN: 1000, 'N/mm²': 1, MPa: 1, kW: 1, W: .001, s: 1, h: 1, min: 60, 'giri/min': 1, 'm/min': 1, 'mm/giro': 1, 'mm/min': 1, '°': 1, '%': 1, 'mm²': 1, 'mm²/min': 1, '€/h': 1, 'cm²': 100, 'mm³': 1, 'cm³': 1000, '°C': 1, 'dm²': 10000, ml: 1, J: 1, 'kJ/mm': 1, 'l/min': 1, 'l/h': 1, A: 1, 'mm/µs': 1, 'µs': 1, dB: 1, '€': 1, MHz: 1, 'J/cm²': 1, HBW: 1, HV: 1, HRC: 1 };
 export const leggi = s => { s = String(s).trim().replace(/\s/g, '').replace(',', '.').replace('−', '-'); return /^-?\d*\.?\d+$/.test(s) ? +s : NaN; };
 const vicino = (a, b, t = .004) => Math.abs(a - b) <= t * Math.abs(b) + 1e-9;
 // tipo: ok | vuoto | unita | impostazione | conto
@@ -16,7 +16,7 @@ export function controlla(p, testo, unita, libero) {
 const senzaNome = (k, t) => { const x = t.startsWith(k + ' è ') ? t.slice(k.length + 3) : t.replace(/^È /, ''); return x[0].toLowerCase() + x.slice(1).replace(/\.$/, ''); };
 export const legenda = p => [[p.formule[0].t.split(' = ')[0], p.nome[0].toLowerCase() + p.nome.slice(1) + ': da trovare', 1], ...[...p.slot.map(s => [s[0], s[2]]), ...(p.leg || []), ...(p.formule.some(f => f.t.includes('π')) ? [['π', '3,14 circa']] : [])].sort((a, b) => a[0].localeCompare(b[0], 'it')).map(([k, t]) => [k, senzaNome(k, t)])];
 // Le lettere usate in tutte le formule di un conto
-export const lettere = p => [...new Set(p.formule.flatMap(f => f.t.split(' = ')[1].replace(/, per (eccesso|difetto)/g, '').replace(/(cos|sin|log) ?/g, '').split(/[\s()/·+−√∛²³^]+/).filter(x => x && !/^[\d.,]+$/.test(x))))];
+export const lettere = p => [...new Set(p.formule.flatMap(f => f.t.split(' = ')[1].replace(/, per (eccesso|difetto)/g, '').replace(/(arccos|cos|sin|log) ?/g, '').split(/[\s()/·+−√∛²³^]+/).filter(x => x && !/^[\d.,]+$/.test(x))))];
 // Due conti con la stessa lettera si distinguono con il nome della lavorazione: «n cava», «n gradino»
 export const sigla = (L, p) => { if (L.filter(q => q.sim === p.sim).length < 2) return p.sim; const m = p.nome.match(/(cava|gradino)( \d+)?/i); return m ? `${p.sim} ${m[0].toLowerCase()}` : p.sim; };
 export const cerca = (p, k) => { const s = p.slot.find(x => x[0] === k) || p.slot[0]; return `${s[0]}, cioè ${senzaNome(s[0], s[2])}`; };
