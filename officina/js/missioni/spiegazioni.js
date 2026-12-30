@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'mandrino-vibrazioni': {
+    vedi: 'Uno schermo con tre picchi, e uno solo che cresce.', capire: 'Come la frequenza di un colpo dice quale parte si rovina.', serve: 'Una macchina ferma all’improvviso costa molto più di un cuscinetto.',
+    passi: [
+      ['Leggere giri, cuscinetto e limiti.', 'Tutte le frequenze partono dai giri.', 'I limiti sono due: allarme e arresto.'],
+      ['Calcolare le frequenze e i giorni.', 'La pista interna incontra le sfere più spesso di quella esterna.', 'La tendenza parte dal valore di oggi, non da zero.', 1],
+      ['Mettere il sensore e trovare il picco.', 'Vicino al cuscinetto, su una parte rigida.', 'Conta il picco nuovo, non quello più a sinistra.'],
+      ['Dare un nome e scegliere il giorno.', 'L’ultimo fermo prima dell’allarme usa tutta la vita buona.', 'Dopo l’allarme si rischia la rottura.'],
+      ['Mettere in sicurezza e intervenire.', 'Energia staccata, lucchetto, cartello.', 'Si apre solo una macchina che non può ripartire.']
+    ]
+  },
   'linea-lean': {
     vedi: 'Quattro stazioni che lavorano e una fila che cresce.', capire: 'Perché accelerare la stazione sbagliata non serve a niente.', serve: 'Ogni reparto, anche piccolo, ha una stazione che decide per tutte.',
     passi: [

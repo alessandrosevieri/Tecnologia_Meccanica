@@ -26,7 +26,8 @@ export const LEZIONI = [
   { id: 'cam-percorso', titolo: 'Dal modello al percorso', sotto: 'Ferma uno schizzo con le quote giuste, poi scegli fresa e passo di finitura.', temi: 'CAD parametrico, vincoli, CAM, cresta residua', url: 'officina/cam-percorso.html' },
   { id: 'taglio-senza-lama', titolo: 'Il taglio senza lama', sotto: 'Scegli fra laser, plasma, acqua e scintille, trova la velocità e compensa il solco.', temi: 'Laser, plasma, getto d’acqua, elettroerosione', url: 'officina/taglio-senza-lama.html' },
   { id: 'strato-additiva', titolo: 'Strato su strato', sotto: 'Inclina un pezzo sul piano di stampa, stampalo e tiralo finché regge.', temi: 'Produzione additiva, anisotropia, supporti', url: 'officina/strato-additiva.html' },
-  { id: 'linea-lean', titolo: 'La linea che aspetta', sotto: 'Sposta i lavori fra le stazioni finché la linea tiene il ritmo del cliente.', temi: 'Takt time, bilanciamento, colli di bottiglia, Lean', url: 'officina/linea-lean.html' }
+  { id: 'linea-lean', titolo: 'La linea che aspetta', sotto: 'Sposta i lavori fra le stazioni finché la linea tiene il ritmo del cliente.', temi: 'Takt time, bilanciamento, colli di bottiglia, Lean', url: 'officina/linea-lean.html' },
+  { id: 'mandrino-vibrazioni', titolo: 'Il mandrino che avvisa', sotto: 'Ascolta le vibrazioni, trova la parte che si rovina e scegli quando fermare.', temi: 'Manutenzione predittiva, vibrazioni, cuscinetti', url: 'officina/mandrino-vibrazioni.html' }
 ];
 const Q = new URLSearchParams(location.search), noto = id => LEZIONI.some(l => l.id === id);
 // La scelta del docente viaggia nel link: «a.b_20270120» = la lezione a subito, la b dal 20 gennaio 2027.
