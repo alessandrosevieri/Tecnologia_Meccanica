@@ -1,7 +1,7 @@
 // Tirante sul piano di stampa, a strati, con supporti; prova di tiro con gli strati inclinati. SVG.
-const f1 = x => x.toFixed(1), G = Math.PI / 180, YP = 104; export const KS = .72, CX = 112;
+const f1 = x => x.toFixed(1), G = Math.PI / 180, YP = 104, CX = 112;
 const sagoma = i => { const t = Math.min(16, i.L * .22), D = i.Dt / 2, d = i.d / 2, c = D - d; return [[0, -D], [t, -D], [t + c * .5, -d], [i.L - t - c * .5, -d], [i.L - t, -D], [i.L, -D], [i.L, D], [i.L - t, D], [i.L - t - c * .5, d], [t + c * .5, d], [t, D], [0, D]]; };
-export function posa(i, phi) { const c = Math.cos(phi * G), s = Math.sin(phi * G), P = sagoma(i).map(([u, w]) => [u * c - w * s, u * s + w * c]), z0 = Math.min(...P.map(p => p[1])), x0 = (Math.min(...P.map(p => p[0])) + Math.max(...P.map(p => p[0]))) / 2, T = ([x, z]) => [CX + (x - x0) * KS, YP - (z - z0) * KS]; return { P: P.map(T), T: (u, w) => T([u * c - w * s, u * s + w * c]) }; }
+export function posa(i, phi) { const KS = Math.min(1.25, 84 / i.L), c = Math.cos(phi * G), s = Math.sin(phi * G), P = sagoma(i).map(([u, w]) => [u * c - w * s, u * s + w * c]), z0 = Math.min(...P.map(p => p[1])), x0 = (Math.min(...P.map(p => p[0])) + Math.max(...P.map(p => p[0]))) / 2, T = ([x, z]) => [CX + (x - x0) * KS, YP - (z - z0) * KS]; return { P: P.map(T), T: (u, w) => T([u * c - w * s, u * s + w * c]) }; }
 const COL = { PLA: '#4fae9d', PETG: '#5b9fc9', ABS: '#b9a58a', 'PA con fibra corta': '#5d686d' };
 export function piatto(i, m, { t = 1, muovi = false, gu = '', sup = m.sup } = {}) {
   const { P, T } = posa(i, m.phi), zt = Math.min(...P.map(p => p[1])), y = YP - (YP - zt) * t, Q = [], cad = gu === 'crolla'; Q.push(`<defs><clipPath id="pz"><path d="M${P.map(p => p.map(f1).join(' ')).join('L')}z"/></clipPath><clipPath id="fa"><rect x="0" y="${f1(y)}" width="240" height="${f1(YP - y + 1)}"/></clipPath></defs><rect x="24" y="${YP}" width="180" height="5" rx="1" fill="#3a4448" stroke="#6d787d" stroke-width=".7"/>`);
