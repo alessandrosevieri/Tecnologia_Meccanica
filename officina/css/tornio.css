@@ -48,3 +48,6 @@ body:has(.doppio) .viste{display:none}.doppio{position:relative;display:flex;jus
 /* Quinta: programma CNC */
 .prog{margin:8px 0;padding:8px 10px;background:#14181a;border-radius:8px;font:500 12.5px/1.55 var(--mono);color:#c9d1d4;overflow-x:auto}.prog span{display:block;padding:0 4px;border-radius:3px;white-space:pre-wrap}.prog .ora{background:#74dcc6;color:#14181a}
 .cinque{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.cinque button{margin:0;padding:0;min-height:46px}
+.tre3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.tre3 button{margin:0;padding:4px;min-height:46px}
+.ban .nodo circle{pointer-events:all}.quattro{display:grid;grid-template-columns:1fr 1fr;gap:8px}.quattro .scelta{display:contents}
+#corpo .secondario[aria-pressed=true]{background:#1f6f62;border-color:#74dcc6;color:#fff}

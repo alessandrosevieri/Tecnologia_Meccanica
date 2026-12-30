@@ -26,6 +26,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Il foglio di lavorazione](officina/foglio-lavorazione.html): cicli di lavorazione, attrezzaggi, tempi e costi, lotto di pareggio
 - [Il ciclo che urta la staffa](officina/cnc-staffa.html): CNC, linguaggio ISO, G81 e G83, G98 e G99, prova a vuoto
 - [Dal modello al percorso](officina/cam-percorso.html): CAD parametrico, gradi di libertà, CAM, cresta residua, tempo di finitura
+- [Il taglio senza lama](officina/taglio-senza-lama.html): laser, plasma, getto d’acqua, elettroerosione a filo, compensazione del solco, costo del taglio
 
 ## Come è fatta una missione
 1. **Prova iniziale:** la mano è subito sulla macchina, per scoprire un errore vero.
@@ -97,6 +98,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **Il ciclo che urta la staffa.** Si vede solo il piano XZ, linguaggio di tipo Fanuc, una sola punta con centrino già fatto.
 
 **Dal modello al percorso.** Passate parallele su fondo quasi piano, giri sul diametro nominale, niente rientri. Il grezzo vero è un po’ più grande del modello.
+
+**Il taglio senza lama.** Resa costante per materiale, niente conicità del bordo, costi orari tipici.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

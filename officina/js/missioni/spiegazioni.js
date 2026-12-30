@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'taglio-senza-lama': {
+    vedi: 'Un raggio che taglia l’acciaio, finché non corre troppo.', capire: 'Come le righe sul bordo raccontano la velocità.', serve: 'Quasi tutta la carpenteria moderna comincia da una lamiera tagliata così.',
+    passi: [
+      ['Leggere spessore, tolleranza e calore ammesso.', 'Ogni richiesta esclude qualche processo.', 'Il più preciso non è sempre il più adatto.'],
+      ['Calcolare velocità, solco, tempo e costo.', 'La resa è l’area di bordo tagliata al minuto.', 'I secondi di sfondamento vanno in minuti.', 1],
+      ['Trovare la velocità sullo sfrido.', 'Righe poco piegate vuol dire raggio che attraversa bene.', 'Troppo piano rovina il bordo quanto troppo forte.'],
+      ['Compensare il solco.', 'Il raggio mangia metà per parte: il percorso va nello scarto.', 'Fuori per il contorno, dentro per il foro.'],
+      ['Partire nello scarto e controllare.', 'Il cratere dello sfondamento non deve toccare il pezzo.', 'Pezzo stretto e foro largo hanno la stessa causa.']
+    ]
+  },
   'cam-percorso': {
     vedi: 'Uno schizzo che sembra finito e si deforma appena lo tocchi.', capire: 'Perché le quote dicono al modello che cosa deve restare fermo.', serve: 'Stampi e pezzi complessi nascono così: modello, percorso, macchina.',
     passi: [
