@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'provetta-jominy': {
+    vedi: 'Un forno, un getto d’acqua che sale e una barretta rovente appesa sopra.', capire: 'Perché due acciai ugualmente duri in superficie sono diversissimi dentro.', serve: 'Prima di scegliere l’acciaio di un albero si guarda la sua curva Jominy: dice se il cuore si tempra.',
+    passi: [
+      ['Leggere acciaio, diametro e durezza al cuore.', 'Conta il cuore, dove il raffreddamento è più lento.', 'Un acciaio duro fuori può essere tenero dentro.'],
+      ['Calcolare forno, durezze e distanza equivalente.', 'Un punto della provetta si raffredda come il cuore dell’albero.', 'La durezza massima dipende solo dal carbonio.', 1],
+      ['Regolare il getto, scaldare, portare la provetta.', 'La prova vale solo se è sempre uguale: 65 mm, 30 minuti, 5 secondi, 10 minuti.', 'Se tardi, la provetta comincia a trasformarsi in aria.'],
+      ['Spianare e fare le impronte.', 'Si toglie la pelle senza carbonio e si appoggia bene il penetratore.', 'Molare a secco rinviene la superficie.'],
+      ['Leggere la curva e decidere.', 'Alla distanza equivalente si legge la durezza al cuore dell’albero.', 'Lo stesso acciaio può bastare per un albero sottile e non per uno grosso.']
+    ]
+  },
   'curve-naso': {
     vedi: 'Un grafico con due curve a forma di naso e un pezzo da raffreddare.', capire: 'Come lo stesso acciaio diventa perlite, bainite o martensite.', serve: 'Molle, fili, lame e punzoni nascono dallo stesso acciaio, raffreddato in modi diversi.',
     passi: [

@@ -13,6 +13,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Dalla ghisa all’acciaio](officina/ghisa-acciaio.html): diagramma ferro-carbonio intero, acciai e ghise, ledeburite, cementite secondaria, ghisa bianca e grigia
 - [Dal forno al bagno](officina/tempra-rinvenimento.html): tempra, temprabilità, martensite, rinvenimento, bonifica
 - [La corsa contro il naso](officina/curve-naso.html): curve TTT, perlite, bainite e martensite, tempra isotermica, effetto degli elementi di lega
+- [La provetta Jominy](officina/provetta-jominy.html): prova Jominy, durezza e temprabilità, curva durezza-distanza, dalla provetta al cuore di un albero
 - [Duro fuori, tenace dentro](officina/strato-cementato.html): cementazione, nitrurazione, microdurezza, CHD e NHD
 - [Il getto con il buco](officina/getto-materozza.html): fonderia in sabbia, modulo, materozza, ritiro del modello
 - [La lamiera che si crepa](officina/laminazione-passate.html): riduzioni, passate, forza di laminazione, incrudimento e ricottura; l’estrusione è descritta nelle schede
@@ -124,6 +125,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **Dalla ghisa all’acciaio.** Liquidus, solidus e Acm dritti, senza la zona del ferro delta. Nel convertitore brucia solo carbonio. Strutture disegnate.
 
 **La corsa contro il naso.** Curve tipiche di un acciaio con 0,8 % di carbonio. Raffreddamento continuo letto sulle TTT, una sola temperatura in tutto il pezzo.
+
+**La provetta Jominy.** Curve tipiche e regolari. Distanza equivalente e durezza con metà martensite sono regole approssimate. L’acqua scorre in tempo accelerato.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 
