@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'curve-naso': {
+    vedi: 'Un grafico con due curve a forma di naso e un pezzo da raffreddare.', capire: 'Come lo stesso acciaio diventa perlite, bainite o martensite.', serve: 'Molle, fili, lame e punzoni nascono dallo stesso acciaio, raffreddato in modi diversi.',
+    passi: [
+      ['Leggere struttura, durezza e spessore.', 'Ogni struttura ha la sua zona sul grafico.', 'Un pezzo spesso si raffredda più piano.'],
+      ['Calcolare temperatura e tempi.', 'Per evitare la perlite bisogna passare a 550 °C prima che cominci.', 'ln è il logaritmo naturale, non log.', 1],
+      ['Scegliere il bagno.', 'Acqua e olio portano a freddo. Il sale fuso tiene il pezzo fermo a una temperatura scelta.', 'Acqua e sale fuso insieme schizzano.'],
+      ['Aspettare la fine.', 'La curva tratteggiata dice quando non cambia più niente.', 'Se esci prima, il resto diventa martensite.'],
+      ['Controllare durezza e struttura.', 'La piega scopre la martensite nascosta.', 'Gli elementi di lega spostano le curve e danno più tempo.']
+    ]
+  },
   'ghisa-acciaio': {
     vedi: 'Un convertitore, il diagramma ferro-carbonio intero e il microscopio.', capire: 'Come dallo stesso ferro liquido nascono acciai e ghise molto diversi.', serve: 'Un basamento, una lima e un albero sono ferro e carbonio: cambia quanto, e come si raffredda.',
     passi: [
