@@ -8,7 +8,9 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [Gli atomi in fila](officina/reticolo-cristallino.html): celle cristalline, densità teorica, piani di scorrimento
 - [Il metallo che gela](officina/metallo-gela.html): solidificazione, sottoraffreddamento, curva di raffreddamento, grandezza del grano e inoculanti
 - [Il grano al microscopio](officina/grano-microscopio.html): preparazione metallografica, indice G, metodo delle intercette
+- [Due metalli in un crogiolo](officina/due-metalli.html): diagrammi di stato delle leghe binarie, eutettico, regola della leva, analisi termica
 - [L’acciaio che cambia dentro](officina/ferro-carbonio.html): diagramma ferro-carbonio, regola della leva, ricottura, conteggio dei punti
+- [Dalla ghisa all’acciaio](officina/ghisa-acciaio.html): diagramma ferro-carbonio intero, acciai e ghise, ledeburite, cementite secondaria, ghisa bianca e grigia
 - [Dal forno al bagno](officina/tempra-rinvenimento.html): tempra, temprabilità, martensite, rinvenimento, bonifica
 - [Duro fuori, tenace dentro](officina/strato-cementato.html): cementazione, nitrurazione, microdurezza, CHD e NHD
 - [Il getto con il buco](officina/getto-materozza.html): fonderia in sabbia, modulo, materozza, ritiro del modello
@@ -115,6 +117,10 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **La carta che avverte.** Una causa per volta, misure senza errore di strumento, limiti da 20 campioni di un processo sano.
 
 **Il metallo che gela.** Alluminio quasi puro. Resa dell’inoculante, calore dello stampo e legame fra sottoraffreddamento e grano sono tipici.
+
+**Due metalli in un crogiolo.** Linee del diagramma dritte, bismuto solido puro, raffreddamento uguale per tutte le leghe. Valori arrotondati.
+
+**Dalla ghisa all’acciaio.** Liquidus, solidus e Acm dritti, senza la zona del ferro delta. Nel convertitore brucia solo carbonio. Strutture disegnate.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

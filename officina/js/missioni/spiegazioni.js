@@ -5,6 +5,26 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'ghisa-acciaio': {
+    vedi: 'Un convertitore, il diagramma ferro-carbonio intero e il microscopio.', capire: 'Come dallo stesso ferro liquido nascono acciai e ghise molto diversi.', serve: 'Un basamento, una lima e un albero sono ferro e carbonio: cambia quanto, e come si raffredda.',
+    passi: [
+      ['Leggere carbonio e materiale.', 'Sotto 2,11 % è acciaio, sopra è ghisa.', 'Bianca o grigia non dipende solo dal carbonio.'],
+      ['Calcolare soffio, colata e struttura.', 'I chili di carbonio dicono quanto ossigeno serve.', 'Il liquidus sale mentre il carbonio scende.', 1],
+      ['Soffiare e correggere la temperatura.', 'Il carbonio bruciando scalda il metallo. Il minerale freddo lo riporta giù.', 'Se il carbonio scende troppo non torna indietro.'],
+      ['Colare e scendere lungo il diagramma.', 'A ogni linea nasce qualcosa: grani, ferrite o cementite, infine perlite.', 'Per la grafite servono silicio e tempo.'],
+      ['Confrontare con le foto campione.', 'La leva dice quanto grano scuro, rete o grafite aspettarsi.', 'In laboratorio si fa con foto campione normalizzate.']
+    ]
+  },
+  'due-metalli': {
+    vedi: 'Un crogiolo con stagno e bismuto, una curva e un diagramma da riempire.', capire: 'Come si costruisce un diagramma di stato, e perché una lega fonde prima dei suoi metalli.', serve: 'Saldature, tappi di sicurezza, ghise e leghe da fonderia si scelgono così. Il diagramma ferro-carbonio si legge allo stesso modo.',
+    passi: [
+      ['Leggere temperatura, lato e massa.', 'La stessa temperatura si trova in due leghe, una per lato dell’eutettico.', 'Conta anche quale metallo è più abbondante.'],
+      ['Calcolare bismuto, eutettico e pendenza.', 'Il liquidus è una retta: basta una proporzione.', 'Nella leva la parte cercata sta dal lato opposto.', 1],
+      ['Costruire il diagramma.', 'Ogni ginocchio è un punto del liquidus. Le soste stanno tutte alla stessa altezza.', 'Bastano due leghe e i due metalli puri.'],
+      ['Pesare, fondere, raffreddare piano.', 'In fretta il ginocchio arriva in ritardo e si legge troppo in basso.', 'Un lingotto impuro sposta la temperatura.'],
+      ['Leggere e correggere.', 'I gradi di differenza, divisi per la pendenza, dicono quanto bismuto manca.', 'Dopo ogni aggiunta si riprova.']
+    ]
+  },
   'metallo-gela': {
     vedi: 'Un crogiolo di alluminio, una tazzina con il termometro e una curva.', capire: 'Come nascono i grani, e perché a volte sono pochi e grossi.', serve: 'Il grano fine rende il getto più resistente e meno fragile. In fonderia si controlla prima di ogni colata.',
     passi: [

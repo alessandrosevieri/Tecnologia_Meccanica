@@ -3,7 +3,7 @@ import { A3, austenite, griglia, LATO } from '../fisica/ferro-carbonio.js';
 import { DATI as D } from '../missioni/ferro-carbonio-dati.js';
 const f1 = x => x.toFixed(1), righe = (id, ang, fondo, c, p, w) => `<pattern id="${id}" width="${p}" height="${p}" patternUnits="userSpaceOnUse" patternTransform="rotate(${ang})"><rect width="${p}" height="${p}" fill="${fondo}"/><path d="M0 ${p / 2} H${p}" stroke="${c}" stroke-width="${w}"/></pattern>`;
 const aghi = (id, ang, fondo, c) => `<pattern id="${id}" width="9" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(${ang})"><rect width="9" height="7" fill="${fondo}"/><path d="M0 1.5 L7 2.4 M2 5.6 L9 4.4 M5 0 L8.4 6.6" stroke="${c}" stroke-width=".8" stroke-linecap="round"/></pattern>`;
-const DEF = '<defs>' + [0, 1, 2, 3, 4, 5].map(k => righe('pe' + k, k * 30 + 8, '#39424a', '#8b969b', 2, .55) + aghi('ma' + k, k * 31, '#5b5a50', '#2b2c29') + aghi('ve' + k, k * 31 + 10, '#8a8d86', '#6a6d67')).join('') + '</defs>';
+export const DEF = '<defs>' + [0, 1, 2, 3, 4, 5].map(k => righe('pe' + k, k * 30 + 8, '#39424a', '#8b969b', 2, .55) + aghi('ma' + k, k * 31, '#5b5a50', '#2b2c29') + aghi('ve' + k, k * 31 + 10, '#8a8d86', '#6a6d67')).join('') + '</defs>';
 const caldo = k => ['#c79a5b', '#cfa566', '#bd9052', '#d2ab70'][k % 4], chiaro = k => ['#e9e9e3', '#e2e3dd', '#eeeee9'][k % 3];
 export const RIEMPI = { austenite: caldo, ferrite: chiaro, perlite: k => `url(#pe${k % 6})`, martensite: k => `url(#ma${k % 6})`, vecchia: k => `url(#ve${k % 6})` };
 // celle: [{ p, tipo }]; nodi: elenco dei punti toccati, oppure null
