@@ -1,0 +1,44 @@
+// Solidificazione di un metallo quasi puro: grani, inoculante, sottoraffreddamento, curva. Nessuna grafica. mm, °C, kg, g, min.
+import { dado } from './casuale.js';
+import { semi, celle } from './voronoi.js';
+import { DATI as D } from '../missioni/metallo-gela-dati.js';
+const it = (x, k = 2) => (+x).toLocaleString('it-IT', { maximumFractionDigits: k, useGrouping: false }), lato = n => 10 / Math.cbrt(n);
+export function incarico(n, livello = 'guidato', due = false) {
+  const g = dado(n * 5303 + 19), d = g.scegli([.75, .8, .85, .9, .95, 1, 1.05, 1.1]), M = g.intero(12, 40), vecchia = g.n() < .4, e = g.scegli([-3, -2, 2, 3, 0]), nome = g.scegli(D.nomi), st = due ? 'sabbia' : 'ghisa';
+  return { numero: n, livello, due, d, M, vecchia, e, nome, st, S: D.stampi[st], v: { d }, snello: false };
+}
+export function conti(i) { const n = (10 / i.d) ** 3, q = (n - i.S.n0) / D.k; return { n, q, m: q * i.M, Tv: D.Tf + D.sopra, Q: i.M * (D.c * D.sopra + D.L), ts: i.M * D.L / i.S.P, dT: D.kd * i.d }; }
+const resa = t => t < D.agita ? .35 + .3 * t : t <= D.svanisce ? 1 : Math.exp(-(t - D.svanisce) / 9);
+// Grani per cm³ che nascono davvero: g grammi, t minuti
+export const nati = (i, m) => i.S.n0 + D.k * m.g / i.M * (i.vecchia ? D.vecchia : 1) * resa(m.t);
+export const grano = (i, m) => lato(nati(i, m)), sotto = (i, m) => D.kd * grano(i, m);
+export const buona = i => { const q = conti(i), g = Math.ceil(q.m * D.scorta); return { T: q.Tv, g, t: 4, agg: i.vecchia ? g : 0 }; };
+export const pronto = (i, m) => grano(i, m) <= i.d * 1.012;
+export function difetto(i, m) {
+  if (m.T < D.Tf + D.freddo) return 'freddo'; if (m.T > D.Tf + D.caldo) return 'caldo'; const q = conti(i);
+  if (!pronto(i, m)) return m.t < D.agita ? 'presto' : m.t > D.svanisce ? 'svanito' : i.vecchia && m.g >= q.m * .97 ? 'vecchia' : 'grosso';
+  return (nati(i, m) - i.S.n0) / D.k > q.q * D.troppo ? 'eccesso' : '';
+}
+export const causa = difetto, esito = (i, m) => { const k = difetto(i, m); return !k ? 'buono' : k === 'eccesso' ? 'riprendere' : 'scarto'; };
+// ---------- Curva della tazzina: tempo da 0 a 1, temperatura letta dalla termocoppia (con il suo errore e)
+export const TM = .3, TR = .37, TS = .8;
+export function curva(dT, e = 0, su = D.sopra) { const Tf = D.Tf; return x => e + (x < TM ? Tf + su + (-dT - su) * (1 - (1 - x / TM) ** 1.25) : x < TR ? Tf - dT * (1 + Math.cos((x - TM) / (TR - TM) * Math.PI)) / 2 : x < TS ? Tf : Tf - 38 * ((x - TS) / (1 - TS)) ** 1.15); }
+export const solido = x => x <= TM ? 0 : x >= TS ? 1 : Math.pow((x - TM) / (TS - TM), .8);
+// Grani su 10 × 10 mm: quante celle si vedono in una sezione con grani di lato d
+const memo = new Map();
+export function sezione(d, seme) { const n = Math.max(5, Math.min(260, Math.round((10 / d) ** 2))), k = n + '/' + seme; if (!memo.has(k)) { if (memo.size > 40) memo.clear(); const S = semi(dado(seme * 37 + n), n, 100), c = celle(S, 100); memo.set(k, S.map((s, j) => ({ s, p: c[j] }))); } return memo.get(k); }
+export function misure(i, m) { const k = difetto(i, m), d = grano(i, m); return [{ id: 'd', t: 'Grano, lato medio', nom: i.d, es: i.d * .012, ei: -i.d, v: k === 'freddo' ? i.d * 2 : d, dis: `max ${it(i.d)}`, mostra: k === 'freddo' ? 'non colato' : it(d) + ' mm', con: 'Conta' }, { id: 'p', t: 'Pori e vuoti', nom: 0, es: 0, ei: 0, v: ['caldo', 'freddo'].includes(k) ? 1 : 0, dis: 'nessuno', mostra: k === 'caldo' ? 'pori di gas' : k === 'freddo' ? 'forma non piena' : 'nessuno', con: 'Guarda' }, { id: 'g', t: 'Grumi di inoculante', nom: 0, es: 0, ei: 0, v: k === 'eccesso' ? 1 : 0, dis: 'nessuno', mostra: k === 'eccesso' ? 'presenti' : 'nessuno', con: 'Guarda' }]; }
+// ---------- Conti dello studente
+export function passi(i) {
+  const q = conti(i), o = [], W = x => o.push(x);
+  W({ id: 'n', sim: 'n', luce: ['d'], nome: 'Grani per centimetro cubo', serve: 'Quanti grani servono perché siano piccoli come chiesto?', un: ['grani/cm³'], tol: .012, val: q.n, formule: [{ t: 'n = (10 / d)³', ok: 1 }, { t: 'n = 10 / d', no: 'Così conti solo i grani su un lato: servono tre direzioni.' }, { t: 'n = (d / 10)³', no: 'Rapporto rovesciato: grani più piccoli, numero più alto.' }], slot: [['d', 'd', 'd è il lato massimo del grano, in mm.']], alt: [[10 / i.d, 'Manca il cubo.'], [(10 / i.d) ** 2, 'Hai fatto il quadrato: serve il cubo.']] });
+  W({ id: 'q', sim: 'q', luce: ['st'], nome: 'Dose di inoculante', serve: 'Chili di barretta per ogni tonnellata di metallo.', un: ['kg/t'], tol: .02, val: q.q, formule: [{ t: 'q = (n − n0) / k', ok: 1 }, { t: 'q = (n + n0) / k', no: 'I grani che nascono da soli si tolgono: quelli ci sono già.' }, { t: 'q = (n − n0) · k', no: 'k dice quanti grani dà ogni kg/t: si divide.' }], slot: [['n', 'n', 'n sono i grani che servono.'], ['n0', 'n0', 'n0 sono i grani che nascono da soli in quello stampo.'], ['k', 'k', 'k sono i grani dati da ogni kg/t di barretta.']], alt: [[q.n / D.k, 'Hai dimenticato i grani che nascono da soli.']].filter(a => Math.abs(a[0] - q.q) > .05 * q.q) });
+  W({ id: 'm', sim: 'm', luce: ['M'], nome: 'Barretta da pesare', serve: 'Chili per tonnellata, per chili di metallo: vengono grammi.', un: ['g', 'kg'], tol: .02, val: q.m, formule: [{ t: 'm = q · M', ok: 1 }, { t: 'm = q / M', no: 'Più metallo, più barretta: si moltiplica.' }, { t: 'm = M / q', no: 'Rapporto rovesciato.' }], slot: [['q', 'q', 'q è la dose appena trovata.'], ['M', 'M', 'M è la massa di metallo nel crogiolo, in kg.']], alt: [[i.M / q.q, 'Si moltiplica.']].filter(a => Math.abs(a[0] - q.m) > .05 * q.m) });
+  W({ id: 'Q', sim: 'Q', luce: ['M'], nome: 'Calore da togliere', serve: `Per raffreddare il liquido di ${D.sopra} °C e poi farlo solidificare.`, un: ['kJ'], tol: .01, val: q.Q, formule: [{ t: 'Q = M · (c · s + L)', ok: 1 }, { t: 'Q = M · c · s', no: 'Manca il calore di fusione, che è la parte più grande.' }, { t: 'Q = M · c · (s + L)', no: 'L è già in kJ/kg: non si moltiplica per c.' }], slot: [['M', 'M', 'M è la massa di metallo, in kg.'], ['c', 'c', 'c è il calore specifico del liquido.'], ['s', 's', 's sono i gradi sopra la fusione.'], ['L', 'L', 'L è il calore di fusione.']], alt: [[i.M * D.c * D.sopra, 'Manca il calore di fusione.'], [i.M * D.L, 'Manca il calore del liquido.']] });
+  W({ id: 'ts', sim: 't', luce: ['st'], nome: 'Durata della sosta', serve: 'Per quanto tempo la temperatura del getto resta ferma?', un: ['s', 'min'], tol: .012, val: q.ts, formule: [{ t: 't = M · L / P', ok: 1 }, { t: 't = M · L · P', no: 'Se lo stampo porta via più calore, il tempo si accorcia.' }, { t: 't = M · c / P', no: 'Durante la sosta la temperatura non cambia: conta solo L.' }], slot: [['M', 'M', 'M è la massa di metallo, in kg.'], ['L', 'L', 'L è il calore di fusione.'], ['P', 'P', 'P è il calore che lo stampo porta via ogni secondo.']], leg: [['c', 'il calore specifico del liquido']], alt: [[q.Q / i.S.P, 'Hai messo anche il calore del liquido: la sosta è solo la solidificazione.']] });
+  W({ id: 'dT', sim: 'ΔT', luce: ['d'], nome: 'Sottoraffreddamento massimo', serve: 'Se la curva scende più di così, il grano sarà troppo grosso.', un: ['°C'], tol: .015, val: q.dT, formule: [{ t: 'ΔT = kd · d', ok: 1 }, { t: 'ΔT = d / kd', no: 'Grano più grosso, minimo più profondo: si moltiplica.' }, { t: 'ΔT = kd / d', no: 'Rapporto rovesciato: qui crescono insieme.' }], slot: [['kd', 'kd', 'kd sono i gradi per ogni millimetro di grano.'], ['d', 'd', 'd è il lato massimo del grano.']], alt: [[D.kd / i.d, 'Rapporto rovesciato.']].filter(a => Math.abs(a[0] - q.dT) > .05 * q.dT) });
+  return o;
+}
+export const gettoni = i => ({ d: { nome: 'grano massimo', txt: it(i.d) + ' mm' }, n0: { nome: 'grani naturali', txt: i.S.n0 + ' /cm³' }, k: { nome: 'resa barretta', txt: String(D.k) }, M: { nome: 'metallo', txt: i.M + ' kg' }, c: { nome: 'calore specifico', txt: it(D.c) + ' kJ/(kg·°C)' }, s: { nome: 'sopra la fusione', txt: D.sopra + ' °C' }, L: { nome: 'calore di fusione', txt: D.L + ' kJ/kg' }, P: { nome: 'lo stampo toglie', txt: i.S.P + ' kW' }, kd: { nome: 'gradi per mm', txt: it(D.kd) } });
+export const riassunto = i => { const q = conti(i), B = buona(i), m = { ...B, g: B.g }; return `${i.nome}, ${i.M} kg, ${i.S.nome.toLowerCase()}, grano max ${it(i.d)} mm. Forno ${B.T} °C, barretta ${it(q.m, 1)} g, attesa da ${D.agita} a ${D.svanisce} min. Limite ΔT ${it(q.dT, 1)} °C. Prima tazzina: ΔT ${it(sotto(i, m), 1)} °C${i.vecchia ? `: barretta vecchia, si aggiungono circa ${B.agg} g.` : ': si cola.'}`; };
+export const rigaPdf = (n, f) => { const i = incarico(n), q = conti(i), B = buona(i), j = incarico(n, 'guidato', true), k = conti(j), C = buona(j); return [n, f(i.d), i.M, f(q.n, 0), f(q.q), f(q.m, 1), f(q.Q, 0), f(q.ts, 0), f(q.dT, 1), i.e > 0 ? '+' + i.e : f(i.e, 0), i.vecchia ? 'vecchia' : 'nuova', B.agg || '–', f(k.q), f(k.m, 1), f(k.ts, 0), C.agg || '–']; };

@@ -6,6 +6,7 @@ Simulazioni di officina per l’istituto tecnico: si legge il disegno, si attrez
 - [L’impronta giusta](officina/prova-durezza.html): Brinell, Vickers, Rockwell, spessore minimo, distanza dal bordo
 - [Il pendolo e il freddo](officina/prova-resilienza.html): resilienza Charpy, transizione duttile-fragile
 - [Gli atomi in fila](officina/reticolo-cristallino.html): celle cristalline, densità teorica, piani di scorrimento
+- [Il metallo che gela](officina/metallo-gela.html): solidificazione, sottoraffreddamento, curva di raffreddamento, grandezza del grano e inoculanti
 - [Il grano al microscopio](officina/grano-microscopio.html): preparazione metallografica, indice G, metodo delle intercette
 - [L’acciaio che cambia dentro](officina/ferro-carbonio.html): diagramma ferro-carbonio, regola della leva, ricottura, conteggio dei punti
 - [Dal forno al bagno](officina/tempra-rinvenimento.html): tempra, temprabilità, martensite, rinvenimento, bonifica
@@ -112,6 +113,8 @@ Aprire i file con un doppio clic non basta: i moduli JavaScript funzionano solo 
 **Il mandrino che avvisa.** Un guasto alla volta, crescita in linea retta, limiti di vibrazione di esempio.
 
 **La carta che avverte.** Una causa per volta, misure senza errore di strumento, limiti da 20 campioni di un processo sano.
+
+**Il metallo che gela.** Alluminio quasi puro. Resa dell’inoculante, calore dello stampo e legame fra sottoraffreddamento e grano sono tipici.
 
 **L’acciaio che cambia dentro.** La linea A3 è una formula semplice che passa per 912 e 727 °C. Manganese e silicio non sono considerati. I grani sono disegnati e i punti contati sono pochi rispetto a un controllo vero.
 

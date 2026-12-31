@@ -5,6 +5,16 @@ export const LIVELLO = {
 export const COMANDI = 'I pulsanti con ▶ si premono una volta: vanno da soli. Premi di nuovo per fermarli. L’utensile si può anche trascinare. Con «Torna indietro» cambi una scelta.';
 export const SEGNALA = 'Se qualcosa è sbagliato o si blocca, premi «Segnala» in basso. Non perdi punti.';
 export const MISSIONI = {
+  'metallo-gela': {
+    vedi: 'Un crogiolo di alluminio, una tazzina con il termometro e una curva.', capire: 'Come nascono i grani, e perché a volte sono pochi e grossi.', serve: 'Il grano fine rende il getto più resistente e meno fragile. In fonderia si controlla prima di ogni colata.',
+    passi: [
+      ['Leggere grano, metallo e forma.', 'La forma decide quanto in fretta esce il calore.', 'Grano piccolo vuol dire tanti inizi.'],
+      ['Calcolare grani, dose e tempi.', 'Ogni kg per tonnellata di barretta dà un numero di grani.', 'Kg per tonnellata, per kg di metallo, dà grammi.', 1],
+      ['Scaldare e mettere la barretta.', 'Il titanio e il boro danno al metallo un appoggio per cominciare.', 'Barretta umida e metallo liquido insieme esplodono.'],
+      ['Far gelare una tazzina e leggere la curva.', 'Più la curva scende sotto la sosta, meno grani sono nati.', 'La termocoppia può sbagliare: conta la differenza fra due letture.'],
+      ['Decidere se colare.', 'Se il minimo è profondo si aggiunge barretta e si riprova.', 'Troppo inoculante lascia grumi duri.']
+    ]
+  },
   'carta-spc': {
     vedi: 'Una fila di punti tranquilli, e uno che scappa.', capire: 'Perché la carta avverte prima che nascano gli scarti.', serve: 'Nelle aziende certificate ogni lotto importante viaggia con la sua carta.',
     passi: [
